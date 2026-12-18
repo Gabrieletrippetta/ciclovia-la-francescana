@@ -102,7 +102,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
      Tre immagini con didascalia. Testi e foto: Pagine › Home › "I segnali della ciclovia". -->
 <section class="segnali py-5" id="segnali">
 <div class="container">
-<h2 class="display-title display-title--sm mb-4" data-animate="fadeInLeft"><?php fr_t( 'segnali_01' ); ?></h2>
+<h2 class="display-title display-title--sm text-center mb-4" data-animate="fadeInDown"><?php fr_t( 'segnali_01' ); ?></h2>
 <ul class="row g-3 g-md-4 list-unstyled mb-0">
 <?php for ( $n = 1; $n <= 3; $n++ ) : ?>
 <li class="col-md-4" data-animate="fadeInUp" data-delay="<?php echo (int) ( ( $n - 1 ) * 150 ); ?>">
