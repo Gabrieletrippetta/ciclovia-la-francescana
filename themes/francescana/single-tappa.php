@@ -34,12 +34,17 @@ $riquadro = function ( $n, $classe ) use ( $foto, $titolo ) {
 	return sprintf( '<div class="media %1$s"%2$s role="img" aria-label="%3$s"></div>', esc_attr( $classe ), fr_sfondo( $url ), esc_attr( $alt ) );
 };
 
-/* Video della testata: assets/video/tappe/<slug>.mp4 (e .webm) nel tema, se esistono. */
+/* Video della testata: campo "Video della testata" della tappa;
+   in mancanza, assets/video/tappe/<slug>.mp4 (e .webm) nel tema, se esistono. */
 $video = array();
-foreach ( array( 'webm', 'mp4' ) as $est ) {
-	$f = 'assets/video/tappe/' . $slug . '.' . $est;
-	if ( file_exists( get_theme_file_path( $f ) ) ) {
-		$video[ $est ] = fr_asset( $f );
+if ( fr_campo( 'video' ) ) {
+	$video['mp4'] = fr_campo( 'video' );
+} else {
+	foreach ( array( 'webm', 'mp4' ) as $est ) {
+		$f = 'assets/video/tappe/' . $slug . '.' . $est;
+		if ( file_exists( get_theme_file_path( $f ) ) ) {
+			$video[ $est ] = fr_asset( $f );
+		}
 	}
 }
 ?>

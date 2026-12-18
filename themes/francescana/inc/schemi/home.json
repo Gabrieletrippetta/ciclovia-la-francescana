@@ -4,6 +4,12 @@
   {
    "nome": "Testata (in alto)",
    "campi": {
+    "video_hero": {
+     "tipo": "video",
+     "etichetta": "Video (muto, in loop)",
+     "predefinito": "{{asset:assets/video/hero.mp4}}",
+     "aiuto": "MP4. Puoi caricarlo nella Libreria media con “Scegli dalla Libreria media”. Vuoto = si vede solo l’immagine."
+    },
     "01_01": {
      "tipo": "immagine",
      "etichetta": "Immagine del video (prima che parta)",
@@ -134,6 +140,12 @@
   {
    "nome": "Itinerari d'ispirazione",
    "campi": {
+    "video_itinerari": {
+     "tipo": "video",
+     "etichetta": "Video (muto, in loop)",
+     "predefinito": "{{asset:assets/video/itinerari.mp4}}",
+     "aiuto": "MP4. Puoi caricarlo nella Libreria media con “Scegli dalla Libreria media”. Vuoto = si vede solo l’immagine."
+    },
     "06_01": {
      "tipo": "immagine",
      "etichetta": "Immagine del video (prima che parta)",
@@ -229,6 +241,17 @@
   {
    "nome": "Abita",
    "campi": {
+    "video_abita": {
+     "tipo": "video",
+     "etichetta": "Video (muto, in loop)",
+     "predefinito": "{{asset:assets/video/abita.mp4}}",
+     "aiuto": "MP4. Puoi caricarlo nella Libreria media con “Scegli dalla Libreria media”. Vuoto = si vede solo l’immagine."
+    },
+    "video_abita_alt": {
+     "tipo": "riga",
+     "etichetta": "Descrizione del video (per chi non vede)",
+     "predefinito": "Paesaggio umbro con borgo"
+    },
     "07_01": {
      "tipo": "riga",
      "etichetta": "Titolo",
@@ -489,6 +512,18 @@
   {
    "nome": "Bacheca dei sorrisi",
    "campi": {
+    "video_sorrisi": {
+     "tipo": "video",
+     "etichetta": "Video (con audio e comandi)",
+     "predefinito": "",
+     "aiuto": "MP4. Puoi caricarlo nella Libreria media con “Scegli dalla Libreria media”. Vuoto = si vede solo l’immagine."
+    },
+    "sottotitoli_sorrisi": {
+     "tipo": "file",
+     "etichetta": "Sottotitoli (file .vtt)",
+     "predefinito": "",
+     "aiuto": "Obbligatori per l’accessibilità se nel video si parla. File di testo .vtt."
+    },
     "10_01": {
      "tipo": "riga",
      "etichetta": "Titolo",

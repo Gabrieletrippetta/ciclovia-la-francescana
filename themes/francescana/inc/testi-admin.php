@@ -49,6 +49,17 @@ function fr_testi_meta_box( $post, $box ) {
 						esc_url( $src ), esc_attr( $id ), esc_attr( $nome ), esc_url( $pred ), $att ? (int) $att : ''
 					);
 					break;
+				case 'video':
+				case 'file':
+					$v = $salvato ? $valori[ $k ] : $pred;
+					printf(
+						'<span class="fr-file"><input type="text" class="widefat code" id="%1$s" name="%2$s" value="%3$s"> <button type="button" class="button fr-file__scegli" data-tipo="%4$s" data-target="%1$s">Scegli dalla Libreria media</button></span>',
+						esc_attr( $id ), esc_attr( $nome ), esc_attr( $v ), 'video' === $c['tipo'] ? 'video' : ''
+					);
+					if ( ! empty( $c['aiuto'] ) ) {
+						echo '<p class="description">' . esc_html( $c['aiuto'] ) . '</p>';
+					}
+					break;
 				case 'link':
 					printf( '<input type="text" class="widefat code" id="%s" name="%s" value="%s">', esc_attr( $id ), esc_attr( $nome ), esc_attr( $salvato ? $valori[ $k ] : $pred ) );
 					break;
@@ -100,7 +111,7 @@ add_action( 'save_post_page', function ( $post_id ) {
 		if ( fr_testi_uguali( $v, fr_risolvi( $c['predefinito'] ) ) ) {
 			continue; // invariato: resta il predefinito
 		}
-		$valori[ $k ] = 'link' === $c['tipo'] ? esc_url_raw( trim( $v ) ) : wp_kses_post( $v );
+		$valori[ $k ] = in_array( $c['tipo'], array( 'link', 'video', 'file' ), true ) ? esc_url_raw( trim( $v ) ) : wp_kses_post( $v );
 	}
 	if ( $valori ) {
 		update_post_meta( $post_id, '_fr_testi', wp_slash( $valori ) );

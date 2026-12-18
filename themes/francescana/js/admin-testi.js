@@ -18,4 +18,15 @@
     $box.find('input').val('');
     $box.find('img').attr('src', $box.data('predefinita'));
   });
+  $(document).on('click', '.fr-file__scegli', function (e) {
+    e.preventDefault();
+    var target = $(this).data('target'), tipo = $(this).data('tipo');
+    var opz = { title: 'Scegli il file', button: { text: 'Usa questo file' }, multiple: false };
+    if (tipo) { opz.library = { type: tipo }; }
+    var frame = wp.media(opz);
+    frame.on('select', function () {
+      $('#' + target).val(frame.state().get('selection').first().toJSON().url);
+    });
+    frame.open();
+  });
 })(jQuery);

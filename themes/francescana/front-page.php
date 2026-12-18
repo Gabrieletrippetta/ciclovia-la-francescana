@@ -10,8 +10,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <!-- ============ HERO (video) ============ -->
 <section class="hero">
 <video autoplay="" class="bg-video" loop="" muted="" playsinline="" poster="<?php fr_img_e( '01_01' ); ?>" preload="metadata">
-<source src="<?php fr_asset_e( 'assets/video/hero.webm' ); ?>" type="video/webm"/>
-<source src="<?php fr_asset_e( 'assets/video/hero.mp4' ); ?>" type="video/mp4"/>
+<?php if ( fr_valore( 'video_hero' ) ) : ?><source src="<?php fr_u( 'video_hero' ); ?>" type="video/mp4"/><?php endif; ?>
 </video>
 <div class="hero__overlay"></div>
 <h1 class="hero__title animate__animated animate__fadeInUp"><?php fr_t( '01_02' ); ?></h1>
@@ -83,8 +82,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <div class="col-lg-7" data-animate="fadeInLeft">
 <div class="video-frame">
 <video autoplay="" class="inline-video" loop="" muted="" playsinline="" poster="<?php fr_img_e( '06_01' ); ?>" preload="metadata">
-<source src="<?php fr_asset_e( 'assets/video/itinerari.webm' ); ?>" type="video/webm"/>
-<source src="<?php fr_asset_e( 'assets/video/itinerari.mp4' ); ?>" type="video/mp4"/>
+<?php if ( fr_valore( 'video_itinerari' ) ) : ?><source src="<?php fr_u( 'video_itinerari' ); ?>" type="video/mp4"/><?php endif; ?>
 </video>
 <p class="video-caption"><?php fr_t( '06_02' ); ?></p>
 </div>
@@ -130,9 +128,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </ul>
 </div>
 <div class="col-12 col-md-6 order-1 order-md-2 position-relative" data-animate="zoomIn">
-<video aria-label="Paesaggio umbro con borgo" autoplay="" class="abita__video" loop="" muted="" playsinline="" poster="<?php fr_img_e( '07_15' ); ?>" preload="metadata">
-<source src="<?php fr_asset_e( 'assets/video/abita.webm' ); ?>" type="video/webm"/>
-<source src="<?php fr_asset_e( 'assets/video/abita.mp4' ); ?>" type="video/mp4"/>
+<video aria-label="<?php fr_alt_e( 'video_abita_alt' ); ?>" autoplay="" class="abita__video" loop="" muted="" playsinline="" poster="<?php fr_img_e( '07_15' ); ?>" preload="metadata">
+<?php if ( fr_valore( 'video_abita' ) ) : ?><source src="<?php fr_u( 'video_abita' ); ?>" type="video/mp4"/><?php endif; ?>
 </video>
 </div>
 <div class="col-6 col-md-3 order-3">
@@ -199,10 +196,9 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <h2 class="display-title mb-4" data-animate="fadeInDown"><?php fr_t( '10_01' ); ?></h2>
 <div class="sorrisi__video mx-auto" data-animate="zoomIn">
 <video class="inline-video" controls="" playsinline="" poster="<?php fr_img_e( '10_02' ); ?>" preload="metadata">
-<source src="<?php fr_asset_e( 'assets/video/sorrisi.webm' ); ?>" type="video/webm"/>
-<source src="<?php fr_asset_e( 'assets/video/sorrisi.mp4' ); ?>" type="video/mp4"/>
+<?php if ( fr_valore( 'video_sorrisi' ) ) : ?><source src="<?php fr_u( 'video_sorrisi' ); ?>" type="video/mp4"/><?php endif; ?>
 <!-- Sottotitoli (obbligatori per l'accessibilità se il video contiene parlato) -->
-<track default="" kind="captions" label="Italiano" src="<?php fr_asset_e( 'assets/video/sorrisi.it.vtt' ); ?>" srclang="it"/>
+<?php if ( fr_valore( 'sottotitoli_sorrisi' ) ) : ?><track default="" kind="captions" label="Italiano" src="<?php fr_u( 'sottotitoli_sorrisi' ); ?>" srclang="it"/><?php endif; ?>
         Il tuo browser non supporta il video.
       </video>
 </div>

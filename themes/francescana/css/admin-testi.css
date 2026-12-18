@@ -7,3 +7,5 @@
 .fr-testi__campo label { display: block; font-weight: 600; margin-bottom: 4px; }
 .fr-immagine { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .fr-immagine img { width: 160px; height: 100px; object-fit: cover; border-radius: 3px; background: #f0f0f1; }
+.fr-file { display: flex; gap: 6px; align-items: center; }
+.fr-file .button { white-space: nowrap; }
