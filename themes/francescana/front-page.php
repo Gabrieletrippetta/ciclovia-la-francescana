@@ -98,6 +98,21 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </div>
 </div>
 </section>
+<!-- ============ I SEGNALI DELLA CICLOVIA ============
+     Tre immagini con didascalia. Testi e foto: Pagine › Home › "I segnali della ciclovia". -->
+<section class="segnali py-5" id="segnali">
+<div class="container">
+<h2 class="display-title display-title--sm mb-4" data-animate="fadeInLeft"><?php fr_t( 'segnali_01' ); ?></h2>
+<ul class="row g-3 g-md-4 list-unstyled mb-0">
+<?php for ( $n = 1; $n <= 3; $n++ ) : ?>
+<li class="col-md-4" data-animate="fadeInUp" data-delay="<?php echo (int) ( ( $n - 1 ) * 150 ); ?>">
+<div class="media ratio-tappa mb-2" role="img" aria-label="<?php fr_alt_e( "segnali_{$n}_alt" ); ?>" style="background-image:url('<?php fr_img_e( "segnali_{$n}_img" ); ?>')"></div>
+<h3 class="tappa-label text-uppercase mb-0"><?php fr_t( "segnali_{$n}_titolo" ); ?></h3>
+</li>
+<?php endfor; ?>
+</ul>
+</div>
+</section>
 <!-- ============ ABITA ============ -->
 <section class="abita py-5" id="abita">
 <div class="container">

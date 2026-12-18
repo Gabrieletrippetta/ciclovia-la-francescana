@@ -172,6 +172,61 @@
    }
   },
   {
+   "nome": "I segnali della ciclovia",
+   "campi": {
+    "segnali_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "I segnali della ciclovia"
+    },
+    "segnali_1_img": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 1",
+     "predefinito": ""
+    },
+    "segnali_1_alt": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine 1 (per chi non vede)",
+     "predefinito": "Stazioni di sosta"
+    },
+    "segnali_1_titolo": {
+     "tipo": "riga",
+     "etichetta": "Didascalia 1",
+     "predefinito": "Stazioni di sosta"
+    },
+    "segnali_2_img": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 2",
+     "predefinito": ""
+    },
+    "segnali_2_alt": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine 2 (per chi non vede)",
+     "predefinito": "I segnai"
+    },
+    "segnali_2_titolo": {
+     "tipo": "riga",
+     "etichetta": "Didascalia 2",
+     "predefinito": "I segnai"
+    },
+    "segnali_3_img": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 3",
+     "predefinito": ""
+    },
+    "segnali_3_alt": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine 3 (per chi non vede)",
+     "predefinito": "I punti di interresse"
+    },
+    "segnali_3_titolo": {
+     "tipo": "riga",
+     "etichetta": "Didascalia 3",
+     "predefinito": "I punti di interresse"
+    }
+   }
+  },
+  {
    "nome": "Abita",
    "campi": {
     "07_01": {
@@ -557,7 +612,7 @@
    }
   },
   {
-   "nome": "Partner",
+   "nome": "Partner e Comuni (in fondo a ogni pagina)",
    "campi": {
     "piede_01_01": {
      "tipo": "riga",
@@ -737,7 +792,7 @@
    }
   },
   {
-   "nome": "Footer",
+   "nome": "Piè di pagina (in fondo a ogni pagina)",
    "campi": {
     "piede_02_01": {
      "tipo": "riga",
