@@ -1,0 +1,560 @@
+{
+ "titolo": "I Territori",
+ "gruppi": [
+  {
+   "nome": "Testata (in alto)",
+   "campi": {
+    "01_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-hero.jpg}}"
+    },
+    "01_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo principale",
+     "predefinito": "I Territori"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 2: «I dodici Comuni attraversati dalla Ciclovia s…»",
+   "campi": {
+    "02_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "I dodici Comuni attraversati dalla Ciclovia sono le tappe di un unico racconto, un filo che intreccia paesaggi, storie e identità in un mosaico armonioso e riconoscibile.<br/> È un viaggio nel cuore dell’Umbria, alla scoperta di un patrimonio che vive nel tempo e si rinnova a ogni incontro: nelle leggende tramandate di generazione in generazione, negli antichi saperi custoditi tra le pietre degli edifici e delle chiese campestri, nelle piazze silenziose delle piccole città, nei vicoli e nelle strade acciottolate di borghi e villaggi."
+    },
+    "02_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-spoleto-duomo.jpg}}"
+    },
+    "02_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Duomo di Spoleto"
+    },
+    "02_04": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 2",
+     "predefinito": "{{asset:assets/img/territori-memoria.jpg}}"
+    },
+    "02_05": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
+     "predefinito": "Giotto, la Predica agli uccelli di San Francesco"
+    },
+    "02_06": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Memoria"
+    },
+    "02_07": {
+     "tipo": "testo",
+     "etichetta": "Testo 3",
+     "predefinito": "Tradizione"
+    },
+    "02_08": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 3",
+     "predefinito": "{{asset:assets/img/territori-tradizione.jpg}}"
+    },
+    "02_09": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 3",
+     "predefinito": "Uva matura sulla vite"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 3: «Foligno Trevi Campello sul Clitunno Spoleto C…»",
+   "campi": {
+    "03_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "<a href=\"#foligno\">Foligno</a> <a href=\"#trevi\">Trevi</a> <a href=\"#campello-sul-clitunno\">Campello sul Clitunno</a> <a href=\"#spoleto\">Spoleto</a> <a href=\"#castel-ritaldi\">Castel Ritaldi</a> <a href=\"#giano-dell-umbria\">Giano dell’Umbria</a> <a href=\"#gualdo-cattaneo\">Gualdo Cattaneo</a> <a href=\"#montefalco\">Montefalco</a> <a href=\"#bevagna\">Bevagna</a> <a href=\"#cannara\">Cannara</a> <a href=\"#assisi\">Assisi</a> <a href=\"#spello\">Spello</a>"
+    }
+   }
+  },
+  {
+   "nome": "Foligno",
+   "campi": {
+    "04_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Foligno"
+    },
+    "04_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-foligno.jpg}}"
+    },
+    "04_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Foligno"
+    },
+    "04_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: Jan Skvaril, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Foligno_6.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "04_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Conosciuta come il “Centro del Mondo”, Foligno accoglie chi la attraversa con la sua energia vivace e il fascino senza tempo della sua storia. Pedalando tra le vie del centro, ci si lascia conquistare da piazze suggestive, palazzi nobiliari e tesori d’arte, da Piazza della Repubblica, con il maestoso Palazzo Trinci e la Cattedrale di San Feliciano, fino alla suggestiva Chiesa di Santa Maria Infraportas, custode di secoli di spiritualità e bellezza. Oltre la città, il paesaggio si apre su una campagna generosa, tra borghi da scoprire, natura incontaminata e sapori che raccontano l’anima più genuina del territorio. Tappa dopo tappa, Foligno invita a rallentare, a guardarsi intorno e a lasciarsi sorprendere: perché qui ogni viaggio diventa un’esperienza da vivere, assaporare e portare con sé."
+    },
+    "04_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "04_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Trevi",
+   "campi": {
+    "05_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Trevi"
+    },
+    "05_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-trevi.jpg}}"
+    },
+    "05_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Trevi"
+    },
+    "05_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: WikiRomaWiki, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Trevi_(Umbria)-_Panorama.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "05_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Pedalare a Trevi significa attraversare un paesaggio dove la storia si intreccia con la bellezza della natura. Lungo le colline degli ulivi, tra antiche case rurali e piccole chiese immerse nel silenzio della campagna, ogni scorcio racconta secoli di vita e tradizioni. Il viaggio conduce poi nel cuore del borgo medievale, tra piazze, palazzi storici e tesori d’arte, da Villa Fabri al Duomo di Sant’Emiliano, fino al suggestivo Teatro Clitunno. E poco fuori dal centro, a custodire la memoria di questa terra, vive da secoli l’ulivo di Sant’Emiliano, monumento naturale che, secondo la tradizione, affonda le sue radici in 1.700 anni di storia. A Trevi, ogni pedalata è un incontro con l’anima autentica dell’Umbria."
+    },
+    "05_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "05_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Campello sul Clitunno",
+   "campi": {
+    "06_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Campello sul Clitunno"
+    },
+    "06_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-campello-sul-clitunno.jpg}}"
+    },
+    "06_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Campello sul Clitunno"
+    },
+    "06_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:CampelloSulClitunnoCampelloAltoPanorama4.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "06_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "A Campello sul Clitunno si trovano le suggestive Fonti del Clitunno, un’oasi di pace in cui le sorgenti affiorano tra salici piangenti e vegetazione lussureggiante, creando riflessi e atmosfere che da secoli ispirano poeti e viaggiatori. Proseguendo, il territorio svela l’antico borgo, colline punteggiate di ulivi e tracce di una storia che vive tra pietre e tradizioni. A Campello sul Clitunno, ogni pedalata è un invito a respirare e lasciarsi guidare dalla bellezza, seguendo il ritmo dolce dell’acqua e della campagna umbra."
+    },
+    "06_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "06_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Spoleto",
+   "campi": {
+    "07_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Spoleto"
+    },
+    "07_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-spoleto.jpg}}"
+    },
+    "07_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Spoleto"
+    },
+    "07_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: Anna Nicoletta Menzella, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Spoleto_veduta_dalla_Rocca.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "07_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "A Spoleto si attraversano secoli di storia immersi nella bellezza. Adagiata sulle pendici di un colle, la città svela a ogni svolta un patrimonio straordinario, dove le vestigia romane incontrano l’eleganza medievale e rinascimentale. Lo sguardo si perde tra le vie del centro storico, si sofferma sulla maestosa Cattedrale di Santa Maria Assunta e raggiunge la Rocca Albornoziana, che domina la valle dall’alto. Poco più in là, l’imponente Ponte delle Torri si apre sul verde del Monteluco, creando uno degli scorci più suggestivi del territorio. Città d’arte e di cultura, animata dalle emozioni del Festival dei Due Mondi, Spoleto invita a lasciarsi sorprendere e a scoprire, pedalata dopo pedalata, un luogo in cui la grandezza della storia si fonde con la quiete della natura."
+    },
+    "07_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "07_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Castel Ritaldi",
+   "campi": {
+    "08_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Castel Ritaldi"
+    },
+    "08_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-castel-ritaldi.jpg}}"
+    },
+    "08_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Castel Ritaldi"
+    },
+    "08_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:CastelRitaldiPanorama1.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "08_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Adagiato sulle colline ai piedi dei Monti Martani, il borgo custodisce tra le antiche mura e le strette vie in pietra le tracce di una storia medievale ancora viva. Poco alla volta, il paesaggio si apre su distese di ulivi e vigneti, stradine di campagna e piccoli tesori nascosti, come la suggestiva Pieve romanica di San Gregorio. Terra di olio pregiato e antiche tradizioni contadine, Castel Ritaldi invita a riscoprire il piacere delle cose semplici, tra profumi, sapori e panorami che accompagnano il viaggio."
+    },
+    "08_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "08_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Giano dell’Umbria",
+   "campi": {
+    "09_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Giano dell’Umbria"
+    },
+    "09_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-giano-dell-umbria.jpg}}"
+    },
+    "09_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Giano dell’Umbria"
+    },
+    "09_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: Hagai Agmon-Snir, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:GianoDellUmbriaMar272024_01.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "09_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Il borgo medievale, raccolto tra antiche mura di pietra, invita a rallentare e a scoprire chiese storiche e scorci che si aprono sulla Valle del Clitunno. Poco lontano, ai piedi dei Monti Martani, l’Abbazia romanica di San Felice emerge tra ulivi e lecci secolari, custode di una spiritualità antica e di tradizioni legate alla coltivazione dell’olivo. È proprio l’olio extravergine, prezioso frutto di questa terra, a raccontare il legame profondo tra la comunità e il suo paesaggio. A Giano dell’Umbria, ogni pedalata è un respiro tra memorie del passato, sapori genuini e una natura che invita a ritrovare il piacere della scoperta."
+    },
+    "09_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "09_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Gualdo Cattaneo",
+   "campi": {
+    "10_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Gualdo Cattaneo"
+    },
+    "10_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-gualdo-cattaneo.jpg}}"
+    },
+    "10_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Gualdo Cattaneo"
+    },
+    "10_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:GualdoCattaneoPanorama2.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "10_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "A Gualdo Cattaneo il Medioevo riaffiora, pedalata dopo pedalata, tra antiche mura e castelli. Arroccato sulle pendici dei Monti Martani, il borgo accoglie con il fascino delle sue vie in pietra e con la possente Rocca Sonora, una fortezza triangolare che domina il paesaggio e custodisce storie di antiche contese. Proseguendo tra strade di campagna e panorami che si aprono sulla valle, si incontrano piccoli borghi fortificati, torri e castelli che sembrano sospesi nel tempo. Qui la storia si intreccia con i profumi della terra: l’olio extravergine d’oliva e i vini delle colline raccontano una tradizione contadina ancora viva, fatta di gesti sapienti e sapori genuini."
+    },
+    "10_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "10_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Montefalco",
+   "campi": {
+    "11_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Montefalco"
+    },
+    "11_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-montefalco.jpg}}"
+    },
+    "11_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Montefalco"
+    },
+    "11_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: Diego Baglieri, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Montefalco_-_veduta_03.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "11_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Montefalco conquista con i suoi panorami emblema del cuore verde dell’Umbria, tra colline ricamate di vigneti e uliveti. Conosciuta come la “Ringhiera dell’Umbria”, questa cittadina regala scorci straordinari sulla valle, mentre le sue antiche mura custodiscono vicoli suggestivi, piazze raccolte e palazzi che conservano il fascino del passato. Nel cuore del borgo, il Complesso Museale di San Francesco accoglie preziosi affreschi di Benozzo Gozzoli, testimonianza di una ricchezza artistica che si intreccia con la vita e le tradizioni del territorio. Ma Montefalco è anche terra di sapori intensi, patria del celebre Sagrantino, vino che racchiude nei suoi profumi il carattere di queste colline."
+    },
+    "11_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "11_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Bevagna",
+   "campi": {
+    "12_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Bevagna"
+    },
+    "12_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-bevagna.jpg}}"
+    },
+    "12_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Bevagna"
+    },
+    "12_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:BevagnaPanorama1.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "12_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Nel cuore della Valle Umbra, questo affascinante borgo conserva l’eredità della romana Mevania, che riaffiora tra le tracce dell’antico teatro e i resti del passato, fino a incontrare la straordinaria bellezza di Piazza Silvestri, una delle piazze medievali più suggestive dell’Umbria. Qui, tra chiese romaniche e palazzi storici, il tempo sembra rallentare. Poco lontano, nelle botteghe del Circuito dei Mestieri Medievali, la carta fatta a mano, la tessitura e la lavorazione della cera raccontano una tradizione artigiana ancora viva. Intorno al borgo, vigneti e uliveti disegnano il paesaggio, invitando a una sosta per assaporare i prodotti della terra."
+    },
+    "12_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "12_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Cannara",
+   "campi": {
+    "13_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Cannara"
+    },
+    "13_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-cannara.jpg}}"
+    },
+    "13_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Cannara"
+    },
+    "13_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: Antonio Dazzetti, <a href=\"https://creativecommons.org/licenses/by/3.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY 3.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:06033_Cannara,_Province_of_Perugia,_Italy_-_panoramio.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "13_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Terra fertile, dove i ritmi della natura accompagnano il viaggio e le tradizioni contadine vivono ancora nei profumi e nei sapori della tavola. Adagiato nella pianura della Valle Umbra, tra Assisi, Spello e Bevagna, questo borgo accoglie con la sua atmosfera genuina e il fascino discreto delle sue vie. Qui la storia si intreccia con una vocazione agricola antica, custodita nei campi che circondano il paese e nelle produzioni che ne hanno fatto una meta amata dagli appassionati di buon cibo. Cannara è infatti celebre per la sua cipolla, protagonista di una tradizione gastronomica che ogni anno anima il borgo con feste e profumi irresistibili. Poco lontano, il territorio conserva anche preziose testimonianze del passato, come l’area archeologica di Urvinum Hortense."
+    },
+    "13_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "13_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Assisi",
+   "campi": {
+    "14_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Assisi"
+    },
+    "14_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-assisi.jpg}}"
+    },
+    "14_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Assisi"
+    },
+    "14_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: Gunnar Bach Pedersen, pubblico dominio, <a href=\"https://commons.wikimedia.org/wiki/File:Assisi_from_M_Subasio.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "14_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Ad Assisi la bellezza del paesaggio si intreccia con una storia capace di parlare al cuore. Adagiata sulle pendici del Monte Subasio, la città che ha dato i natali al Santo d’Italia, San Francesco, accoglie tra i suoi vicoli in pietra rosa, piazze medievali e scorci luminosi sulla Valle Umbra, in un clima di pace e spiritualità. Le sue strade conducono alla maestosa Basilica di San Francesco, scrigno di arte e spiritualità, dove gli affreschi, tra gli altri, di Giotto, Cimabue e Simone Martini, rappresentano uno dei più importanti patrimoni dell’arte medievale italiana. Poco lontano, la Basilica di Santa Chiara, la Rocca Maggiore e gli antichi vicoli custodiscono altre testimonianze di un passato ancora vivo. Fuori dalle mura, sentieri immersi nel verde, uliveti e paesaggi silenziosi accompagnano il viaggio verso una natura che invita alla contemplazione."
+    },
+    "14_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "14_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  },
+  {
+   "nome": "Spello",
+   "campi": {
+    "15_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Spello"
+    },
+    "15_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/territori-spello.jpg}}"
+    },
+    "15_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Spello"
+    },
+    "15_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Foto: WikiRomaWiki, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_di_Spello.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+    },
+    "15_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "A Spello la poesia dei secoli di storia si incontra in ogni angolo di strada. Situato alle pendici del Monte Subasio, con lo sguardo rivolto alla Valle Umbra, Spello accoglie tra vicoli fioriti, archi antichi e balconi colorati, in un intreccio di bellezza medievale e memorie romane. Attraversando le sue stradine si incontrano porte monumentali, resti delle antiche mura e la splendida Cappella Baglioni, nella Collegiata di Santa Maria Maggiore, impreziosita dagli affreschi del Pinturicchio. Ma Spello è anche un borgo che celebra la bellezza attraverso i fiori, protagonisti delle celebri Infiorate, quando le strade si trasformano in straordinari tappeti di petali e colori. Intorno, uliveti e colline accompagnano il viaggio con profumi e panorami che invitano a rallentare."
+    },
+    "15_06": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "Luoghi da scoprire"
+    },
+    "15_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "↑ Torna all’elenco dei comuni"
+    }
+   }
+  }
+ ]
+}

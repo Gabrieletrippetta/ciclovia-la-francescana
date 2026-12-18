@@ -1,0 +1,150 @@
+{
+ "titolo": "Le Tappe",
+ "gruppi": [
+  {
+   "nome": "Testata (in alto)",
+   "campi": {
+    "01_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/percorsi-hero.jpg}}"
+    },
+    "01_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo principale",
+     "predefinito": "Le Tappe"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 2: «Pedala attraverso alcuni degli scenari paesag…»",
+   "campi": {
+    "02_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Pedala attraverso alcuni degli scenari paesaggistici più suggestivi dell’Umbria, lasciandoti guidare dal ritmo della strada, tra vallate, sentieri accarezzati dai torrenti e silenziosi villaggi di pietra rosa. Addentrati nei boschi di querce, faggi, ulivi e vigneti, respira l’aria fresca, ascolta i suoni della natura e concediti il tempo di osservare ciò che, spesso, attraversiamo senza vedere."
+    }
+   }
+  },
+  {
+   "nome": "Sezione 3",
+   "campi": {
+    "03_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/percorsi-valle.jpg}}"
+    },
+    "03_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Vista dall’alto della valle con campi e paesi"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 4: «Lungo il cammino, fermati nei frantoi, nelle …»",
+   "campi": {
+    "04_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Lungo il cammino, fermati nei frantoi, nelle cantine e nelle piccole botteghe artigiane dove gesti antichi e saperi tramandati custodiscono la memoria dei luoghi. Assaggia i piatti della tradizione, scopri i sapori di una terra che si racconta attraverso i suoi prodotti e le mani di chi li crea. Ma, soprattutto, incontra le persone. Ascolta le loro storie, condividi un momento, lasciati sorprendere da ciò che non avevi previsto. Concediti il tempo di andare e scoprirai che un luogo smette di essere una meta e diventa un’esperienza da portare con te."
+    }
+   }
+  },
+  {
+   "nome": "Sezione 5",
+   "campi": {
+    "05_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/percorsi-borgo.jpg}}"
+    },
+    "05_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Casa in pietra con ulivo"
+    },
+    "05_03": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 2",
+     "predefinito": "{{asset:assets/img/percorsi-ulivi.jpg}}"
+    },
+    "05_04": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
+     "predefinito": "Rami di ulivo con olive"
+    }
+   }
+  },
+  {
+   "nome": "Mappa + altimetria",
+   "campi": {
+    "06_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "<span class=\"dato__etichetta\">Dislivello totale</span><span class=\"dato__valore\">1.913 m</span>"
+    },
+    "06_02": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "<span class=\"dato__etichetta\">Lunghezza totale</span><span class=\"dato__valore\">183,9 km</span>"
+    },
+    "06_03": {
+     "tipo": "testo",
+     "etichetta": "Testo 3",
+     "predefinito": "<span class=\"dato__etichetta\">Durata</span><span class=\"dato__valore\">2-3 giorni</span>"
+    },
+    "06_04": {
+     "tipo": "testo",
+     "etichetta": "Testo 4",
+     "predefinito": "Anello di circa 184 km in 12 tappe, con partenza e arrivo a Foligno, passando per Trevi, Campello sul Clitunno, Spoleto, Castel Ritaldi, Giano dell’Umbria, Gualdo Cattaneo, Montefalco, Bevagna, Cannara, Assisi e Spello. Distanze e dislivelli di ogni tappa sono nell’elenco “Le Tappe” più in basso."
+    },
+    "06_05": {
+     "tipo": "riga",
+     "etichetta": "Etichetta",
+     "predefinito": "Chiudi ×"
+    },
+    "06_06": {
+     "tipo": "testo",
+     "etichetta": "Testo 5",
+     "predefinito": "<span class=\"alt-title\">Altimetria</span> <span class=\"alt-stats\" id=\"alt-stats\"></span>"
+    },
+    "06_07": {
+     "tipo": "testo",
+     "etichetta": "Testo 6",
+     "predefinito": "Scorri sul grafico o sulla mappa"
+    },
+    "06_08": {
+     "tipo": "testo",
+     "etichetta": "Testo 7",
+     "predefinito": "Tracciato dimostrativo: verrà sostituito dal GPX ufficiale."
+    },
+    "06_09": {
+     "tipo": "riga",
+     "etichetta": "Etichetta 2",
+     "predefinito": "Mappa a tutto schermo"
+    },
+    "06_10": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Scarica la mappa GPX"
+    },
+    "06_11": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{asset:assets/gpx/la-francescana.gpx}}"
+    }
+   }
+  },
+  {
+   "nome": "Le tappe",
+   "campi": {
+    "07_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Le Tappe"
+    }
+   }
+  }
+ ]
+}

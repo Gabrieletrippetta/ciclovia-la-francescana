@@ -1,0 +1,765 @@
+{
+ "titolo": "Home",
+ "gruppi": [
+  {
+   "nome": "Testata (in alto)",
+   "campi": {
+    "01_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine del video (prima che parta)",
+     "predefinito": "{{asset:assets/img/hero-poster.jpg}}"
+    },
+    "01_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo principale",
+     "predefinito": "Risuonare con la Terra"
+    }
+   }
+  },
+  {
+   "nome": "Striscia foto",
+   "campi": {
+    "02_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclisti-tramonto.jpg}}"
+    },
+    "02_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Ciclisti al tramonto"
+    },
+    "02_03": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 2",
+     "predefinito": "{{asset:assets/img/strada-tornanti.jpg}}"
+    },
+    "02_04": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
+     "predefinito": "Strada di collina con tornanti"
+    }
+   }
+  },
+  {
+   "nome": "Il percorso",
+   "campi": {
+    "03_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/paesaggio-verde.jpg}}"
+    },
+    "03_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Il Percorso"
+    },
+    "03_03": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La Ciclovia La Francescana è un <strong>“Parco dell’Uomo”</strong>: un percorso di 185 chilometri complessivi immerso nella natura e nel paesaggio umbro, dove incontrare paesi, persone, memorie e dove connettersi con sé stessi. Un territorio da <strong>abitare</strong> lentamente al ritmo della bicicletta, al ritmo del vento, dell’acqua e della terra."
+    },
+    "03_04": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Il percorso"
+    },
+    "03_05": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{link:la-ciclovia.html}}"
+    }
+   }
+  },
+  {
+   "nome": "Mappa + altimetria",
+   "campi": {
+    "04_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Anello di circa 184 km in 12 tappe, con partenza e arrivo a Foligno, passando per Trevi, Campello sul Clitunno, Spoleto, Castel Ritaldi, Giano dell’Umbria, Gualdo Cattaneo, Montefalco, Bevagna, Cannara, Assisi e Spello. Distanze e dislivelli di ogni tappa sono nella pagina Le Tappe."
+    },
+    "04_02": {
+     "tipo": "riga",
+     "etichetta": "Etichetta",
+     "predefinito": "Chiudi ×"
+    },
+    "04_03": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Esplora il percorso"
+    },
+    "04_04": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{link:tappe.html}}#mappa"
+    },
+    "04_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "<span class=\"alt-title\">Altimetria</span> <span class=\"alt-stats\" id=\"alt-stats\"></span>"
+    },
+    "04_06": {
+     "tipo": "testo",
+     "etichetta": "Testo 3",
+     "predefinito": "Scorri sul grafico o sulla mappa"
+    },
+    "04_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo) 2",
+     "predefinito": "Scarica la mappa GPX"
+    },
+    "04_08": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo) 2",
+     "predefinito": "{{asset:assets/gpx/la-francescana.gpx}}"
+    },
+    "04_09": {
+     "tipo": "testo",
+     "etichetta": "Testo 4",
+     "predefinito": "Tracciato dimostrativo: verrà sostituito dal GPX ufficiale."
+    }
+   }
+  },
+  {
+   "nome": "Le tappe",
+   "campi": {
+    "05_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Le Tappe"
+    }
+   }
+  },
+  {
+   "nome": "Itinerari d'ispirazione",
+   "campi": {
+    "06_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine del video (prima che parta)",
+     "predefinito": "{{asset:assets/img/itinerari-poster.jpg}}"
+    },
+    "06_02": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Scegli La Francescana che più risuona con te"
+    },
+    "06_03": {
+     "tipo": "testo",
+     "etichetta": "Titolo",
+     "predefinito": "Itinerari<br/>d’Ispirazione"
+    },
+    "06_04": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Tre itinerari tematici per lasciarsi incantare dai luoghi della Cultura in Umbria."
+    },
+    "06_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 3",
+     "predefinito": "Pedala tra boschi che sussurrano antiche storie, valli che abbracciano silenzi preziosi, dolci colline trapuntate di filari di vite, chiese campestri e piccoli borghi che disegnano paesaggi senza tempo."
+    },
+    "06_06": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Scopri"
+    },
+    "06_07": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{link:itinerari/spello-splendidissima.html}}"
+    }
+   }
+  },
+  {
+   "nome": "Abita",
+   "campi": {
+    "07_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "ABITA"
+    },
+    "07_02": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "I luoghi che incontri"
+    },
+    "07_03": {
+     "tipo": "riga",
+     "etichetta": "Link (testo)",
+     "predefinito": "FOLIGNO"
+    },
+    "07_04": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo)",
+     "predefinito": "{{link:territori.html}}#foligno"
+    },
+    "07_05": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 2",
+     "predefinito": "TREVI"
+    },
+    "07_06": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 2",
+     "predefinito": "{{link:territori.html}}#trevi"
+    },
+    "07_07": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 3",
+     "predefinito": "CAMPELLO SUL CLITUNNO"
+    },
+    "07_08": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 3",
+     "predefinito": "{{link:territori.html}}#campello-sul-clitunno"
+    },
+    "07_09": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 4",
+     "predefinito": "SPOLETO"
+    },
+    "07_10": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 4",
+     "predefinito": "{{link:territori.html}}#spoleto"
+    },
+    "07_11": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 5",
+     "predefinito": "CASTEL RITALDI"
+    },
+    "07_12": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 5",
+     "predefinito": "{{link:territori.html}}#castel-ritaldi"
+    },
+    "07_13": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 6",
+     "predefinito": "GIANO DELL’UMBRIA"
+    },
+    "07_14": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 6",
+     "predefinito": "{{link:territori.html}}#giano-dell-umbria"
+    },
+    "07_15": {
+     "tipo": "immagine",
+     "etichetta": "Immagine del video (prima che parta)",
+     "predefinito": "{{asset:assets/img/abita-poster.jpg}}"
+    },
+    "07_16": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 7",
+     "predefinito": "GUALDO CATTANEO"
+    },
+    "07_17": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 7",
+     "predefinito": "{{link:territori.html}}#gualdo-cattaneo"
+    },
+    "07_18": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 8",
+     "predefinito": "MONTEFALCO"
+    },
+    "07_19": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 8",
+     "predefinito": "{{link:territori.html}}#montefalco"
+    },
+    "07_20": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 9",
+     "predefinito": "BEVAGNA"
+    },
+    "07_21": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 9",
+     "predefinito": "{{link:territori.html}}#bevagna"
+    },
+    "07_22": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 10",
+     "predefinito": "CANNARA"
+    },
+    "07_23": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 10",
+     "predefinito": "{{link:territori.html}}#cannara"
+    },
+    "07_24": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 11",
+     "predefinito": "ASSISI"
+    },
+    "07_25": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 11",
+     "predefinito": "{{link:territori.html}}#assisi"
+    },
+    "07_26": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 12",
+     "predefinito": "SPELLO"
+    },
+    "07_27": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 12",
+     "predefinito": "{{link:territori.html}}#spello"
+    },
+    "07_28": {
+     "tipo": "riga",
+     "etichetta": "Link (testo) 13",
+     "predefinito": "Scopri le città e i paesi"
+    },
+    "07_29": {
+     "tipo": "link",
+     "etichetta": "Link (indirizzo) 13",
+     "predefinito": "{{link:territori.html}}"
+    }
+   }
+  },
+  {
+   "nome": "Le comunità",
+   "campi": {
+    "08_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/comunita.jpg}}"
+    },
+    "08_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Le Comunità"
+    },
+    "08_03": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Chi percorre La Francescana non è soltanto un visitatore, ma è - anche solo per qualche giorno - un abitante temporaneo di questa terra. Conosci i volti, le storie e i mestieri delle comunità che abitano i luoghi che stai attraversando. Fermati con loro. Dialoga. Ascolta. Accogli. È un modo per riempire il tuo bagaglio di esperienze che non pesano, ma arricchiscono l’anima."
+    },
+    "08_04": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Conosci Le Comunità"
+    },
+    "08_05": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{link:comunita.html}}"
+    }
+   }
+  },
+  {
+   "nome": "Notizie",
+   "campi": {
+    "09_01": {
+     "tipo": "immagine",
+     "etichetta": "Foto del mosaico (se non ci sono notizie con immagine)",
+     "predefinito": "{{asset:assets/img/notizie-1.jpg}}"
+    },
+    "09_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Evento"
+    },
+    "09_03": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Notizie"
+    },
+    "09_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Ogni città e paese ha qualcosa da raccontare e persone da incontrare."
+    },
+    "09_05": {
+     "tipo": "immagine",
+     "etichetta": "Foto del mosaico (se non ci sono notizie con immagine) 2",
+     "predefinito": "{{asset:assets/img/notizie-2.jpg}}"
+    },
+    "09_06": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
+     "predefinito": "Borgo"
+    },
+    "09_07": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Consulta il calendario degli eventi lungo il tuo percorso e lasciati sorprendere da ciò che accade."
+    },
+    "09_08": {
+     "tipo": "immagine",
+     "etichetta": "Foto del mosaico (se non ci sono notizie con immagine) 3",
+     "predefinito": "{{asset:assets/img/notizie-3.jpg}}"
+    },
+    "09_09": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 3",
+     "predefinito": "Piazza"
+    },
+    "09_10": {
+     "tipo": "immagine",
+     "etichetta": "Foto del mosaico (se non ci sono notizie con immagine) 4",
+     "predefinito": "{{asset:assets/img/notizie-4.jpg}}"
+    },
+    "09_11": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 4",
+     "predefinito": "Persone"
+    },
+    "09_12": {
+     "tipo": "immagine",
+     "etichetta": "Foto del mosaico (se non ci sono notizie con immagine) 5",
+     "predefinito": "{{asset:assets/img/notizie-5.jpg}}"
+    },
+    "09_13": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 5",
+     "predefinito": "Paesaggio"
+    },
+    "09_14": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Scopri di Più"
+    },
+    "09_15": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{notizie}}"
+    }
+   }
+  },
+  {
+   "nome": "Bacheca dei sorrisi",
+   "campi": {
+    "10_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Bacheca dei Sorrisi"
+    },
+    "10_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine del video (prima che parta)",
+     "predefinito": "{{asset:assets/img/sorrisi-poster.jpg}}"
+    },
+    "10_03": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Uno spazio dei racconti. La video rubrica per conoscere chi abita il territorio che stai attraversando."
+    }
+   }
+  },
+  {
+   "nome": "Gli strumenti",
+   "campi": {
+    "11_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/bosco.jpg}}"
+    },
+    "11_02": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Lentius, Profundius, Suavius"
+    },
+    "11_03": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Gli Strumenti"
+    },
+    "11_04": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "La tua cassetta degli attrezzi per essere un turista responsabile"
+    },
+    "11_05": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Scarica la Guida"
+    },
+    "11_06": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{asset:assets/pdf/guida.pdf}}"
+    },
+    "11_07": {
+     "tipo": "testo",
+     "etichetta": "Testo 3",
+     "predefinito": "Muoviti lentamente nel territorio de La Francescana e ritornerai a capire te stesso e a vedere ciò che la velocità di tutti i giorni non ti permette di fare."
+    },
+    "11_08": {
+     "tipo": "testo",
+     "etichetta": "Testo 4",
+     "predefinito": "Un’occasione per ritrovare il senso delle cose, riscoprire il legame profondo con la terra e con chi la custodisce, e lasciare che ogni passo diventi un gesto di cura."
+    },
+    "11_09": {
+     "tipo": "testo",
+     "etichetta": "Testo 5",
+     "predefinito": "Viaggiare lentamente non significa soltanto attraversare un territorio, ma lasciarsi attraversare da esso e tornare a casa con uno sguardo nuovo sul mondo."
+    },
+    "11_10": {
+     "tipo": "riga",
+     "etichetta": "Pulsante",
+     "predefinito": "Contattaci"
+    }
+   }
+  },
+  {
+   "nome": "Un timbro per ogni tappa",
+   "campi": {
+    "12_01": {
+     "tipo": "testo",
+     "etichetta": "Titolo",
+     "predefinito": "Un timbro<br/>per ogni<br/>tappa"
+    },
+    "12_02": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Piccole tracce di un viaggio che lascia il segno. A ogni tappa, un simbolo da raccogliere, un incontro da ricordare, un’emozione da custodire. Riempi il tuo taccuino di storie, testimonianza autentica del tuo viaggio."
+    },
+    "12_03": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Scarica il PDF"
+    },
+    "12_04": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{asset:assets/pdf/taccuino-timbri.pdf}}"
+    },
+    "12_05": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/logo/logo-ciclovia-nero-600.png}}"
+    },
+    "12_06": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Timbro La Francescana"
+    }
+   }
+  },
+  {
+   "nome": "Immagine finale",
+   "campi": {
+    "13_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/finale.jpg}}"
+    },
+    "13_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Viaggiatrice a braccia aperte davanti alla valle"
+    }
+   }
+  },
+  {
+   "nome": "Partner",
+   "campi": {
+    "piede_01_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Promotori e partner"
+    },
+    "piede_01_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/loghi/ciclostorica-scuro.png}}"
+    },
+    "piede_01_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "La Francescana – Ciclostorica dell’Umbria"
+    },
+    "piede_01_04": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 2",
+     "predefinito": "{{asset:assets/img/loghi/felcos.png}}"
+    },
+    "piede_01_05": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
+     "predefinito": "FELCOS Umbria"
+    },
+    "piede_01_06": {
+     "tipo": "riga",
+     "etichetta": "Testo",
+     "predefinito": "(si apre in una nuova scheda)"
+    },
+    "piede_01_07": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 3",
+     "predefinito": "{{asset:assets/img/loghi/strada-olio.png}}"
+    },
+    "piede_01_08": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 3",
+     "predefinito": "Strada dell’Olio DOP Umbria"
+    },
+    "piede_01_09": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 4",
+     "predefinito": "{{asset:assets/img/loghi/strada-sagrantino.png}}"
+    },
+    "piede_01_10": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 4",
+     "predefinito": "La Strada del Sagrantino"
+    },
+    "piede_01_11": {
+     "tipo": "riga",
+     "etichetta": "Sottotitolo",
+     "predefinito": "I Comuni della Ciclovia"
+    },
+    "piede_01_12": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 5",
+     "predefinito": "{{asset:assets/img/loghi/comune-foligno.png}}"
+    },
+    "piede_01_13": {
+     "tipo": "riga",
+     "etichetta": "Testo 2",
+     "predefinito": "Foligno"
+    },
+    "piede_01_14": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 6",
+     "predefinito": "{{asset:assets/img/loghi/comune-trevi.png}}"
+    },
+    "piede_01_15": {
+     "tipo": "riga",
+     "etichetta": "Testo 3",
+     "predefinito": "Trevi"
+    },
+    "piede_01_16": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 7",
+     "predefinito": "{{asset:assets/img/loghi/comune-campello-sul-clitunno.png}}"
+    },
+    "piede_01_17": {
+     "tipo": "riga",
+     "etichetta": "Testo 4",
+     "predefinito": "Campello sul Clitunno"
+    },
+    "piede_01_18": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 8",
+     "predefinito": "{{asset:assets/img/loghi/comune-spoleto.png}}"
+    },
+    "piede_01_19": {
+     "tipo": "riga",
+     "etichetta": "Testo 5",
+     "predefinito": "Spoleto"
+    },
+    "piede_01_20": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 9",
+     "predefinito": "{{asset:assets/img/loghi/comune-castel-ritaldi.png}}"
+    },
+    "piede_01_21": {
+     "tipo": "riga",
+     "etichetta": "Testo 6",
+     "predefinito": "Castel Ritaldi"
+    },
+    "piede_01_22": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 10",
+     "predefinito": "{{asset:assets/img/loghi/comune-giano-dell-umbria.png}}"
+    },
+    "piede_01_23": {
+     "tipo": "riga",
+     "etichetta": "Testo 7",
+     "predefinito": "Giano dell’Umbria"
+    },
+    "piede_01_24": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 11",
+     "predefinito": "{{asset:assets/img/loghi/comune-gualdo-cattaneo.png}}"
+    },
+    "piede_01_25": {
+     "tipo": "riga",
+     "etichetta": "Testo 8",
+     "predefinito": "Gualdo Cattaneo"
+    },
+    "piede_01_26": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 12",
+     "predefinito": "{{asset:assets/img/loghi/comune-montefalco.png}}"
+    },
+    "piede_01_27": {
+     "tipo": "riga",
+     "etichetta": "Testo 9",
+     "predefinito": "Montefalco"
+    },
+    "piede_01_28": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 13",
+     "predefinito": "{{asset:assets/img/loghi/comune-bevagna.png}}"
+    },
+    "piede_01_29": {
+     "tipo": "riga",
+     "etichetta": "Testo 10",
+     "predefinito": "Bevagna"
+    },
+    "piede_01_30": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 14",
+     "predefinito": "{{asset:assets/img/loghi/comune-cannara.png}}"
+    },
+    "piede_01_31": {
+     "tipo": "riga",
+     "etichetta": "Testo 11",
+     "predefinito": "Cannara"
+    },
+    "piede_01_32": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 15",
+     "predefinito": "{{asset:assets/img/loghi/comune-assisi.png}}"
+    },
+    "piede_01_33": {
+     "tipo": "riga",
+     "etichetta": "Testo 12",
+     "predefinito": "Assisi"
+    },
+    "piede_01_34": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 16",
+     "predefinito": "{{asset:assets/img/loghi/comune-spello.png}}"
+    },
+    "piede_01_35": {
+     "tipo": "riga",
+     "etichetta": "Testo 13",
+     "predefinito": "Spello"
+    }
+   }
+  },
+  {
+   "nome": "Footer",
+   "campi": {
+    "piede_02_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Ciclovia La Francescana"
+    },
+    "piede_02_02": {
+     "tipo": "testo",
+     "etichetta": "Indirizzo",
+     "predefinito": "Piazza Piermarini, 2<br/>06034 Foligno (PG)<br/>Italia"
+    },
+    "piede_02_03": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Telefono: <a href=\"tel:+391234567890\">+39 123 456 7890</a><br/> Email: <a href=\"mailto:info@example.it\">info@example.it</a>"
+    },
+    "piede_02_04": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "© <span id=\"year\"></span> La Francescana"
+    }
+   }
+  }
+ ]
+}

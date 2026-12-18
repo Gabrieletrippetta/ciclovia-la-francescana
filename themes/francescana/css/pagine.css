@@ -1,0 +1,331 @@
+/* =========================================================
+   Ciclovia La Francescana — pagine interne
+   Caricato DOPO style.css solo nelle pagine interne.
+   Pagine scure: <body class="pagina pagina--scura">
+   Pagine chiare: <body class="pagina pagina--chiara">
+   ========================================================= */
+
+:root {
+  --nero: #121212;
+  --arancio: #ff751f;
+  --salvia: #9aa197;
+  --salvia-scura: #7f887c;
+  --terracotta: #A74D4A;
+}
+
+/* ---------- Tema ---------- */
+.pagina--scura { background: var(--nero); color: #f3f1ec; }
+.pagina--chiara { background: #fbfbfb; color: var(--testo); }
+.text-arancio { color: var(--arancio); }
+.text-terracotta { color: var(--terracotta); }
+.text-nero { color: var(--nero); }
+.text-lime { color: var(--lime); }
+.bg-nero { background: var(--nero); color: #f3f1ec; }
+.bg-salvia { background: var(--salvia); color: #fff; }
+.bg-chiaro { background: #fbfbfb; color: var(--testo); }
+
+/* Testo corrente delle pagine interne: piccolo e arioso come nel mockup */
+:where(.pagina) p { font-size: 1rem; line-height: 1.7; }   /* :where = specificità zero, le classi sotto vincono */
+.pagina .testo-lungo { max-width: 62ch; }
+.pagina .testo-centrato { max-width: 78ch; margin-inline: auto; }
+.citazione { font-style: italic; }
+
+/* ---------- Hero ---------- */
+.hero-pagina {
+  position: relative;
+  min-height: 72vh;
+  display: flex;
+  align-items: flex-start;
+  padding-top: clamp(9.5rem, 18vh, 11rem);   /* il titolo parte sotto l'header alto */
+  color: #fff;
+}
+.hero-pagina::before {            /* velo per leggere header e titolo */
+  content: "";
+  position: absolute; inset: 0;
+  /* il velo è più scuro dove sta il titolo (in alto, o in basso con --basso): così il lime
+     resta leggibile (≥ 3:1) anche su foto/video molto chiari, beige o verdi */
+  background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.5) 45%, rgba(0,0,0,.15) 75%, rgba(0,0,0,.3) 100%);
+}
+.hero-pagina--basso::before {
+  background: linear-gradient(180deg, rgba(0,0,0,.5) 0%, rgba(0,0,0,.1) 30%, rgba(0,0,0,.45) 60%, rgba(0,0,0,.66) 100%);
+}
+.hero-pagina .container { position: relative; }
+.hero-pagina__titolo {
+  font-family: var(--font-titoli);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  line-height: 1;
+  color: var(--lime);
+  margin: 0;
+  text-shadow: 0 0 2px rgba(0,0,0,.45), 0 2px 18px rgba(0,0,0,.6);   /* alone scuro: stacca il lime da foto chiare */
+}
+.hero-pagina__intro { max-width: 70ch; margin-top: 1.25rem; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+/* Riserva: se una foto/video specifico rende il lime poco leggibile, aggiungere alla <section> della testata
+   la classe "hero-pagina--titolo-bianco" (solo quella pagina avrà il titolo bianco). */
+.hero-pagina--titolo-bianco .hero-pagina__titolo { color: #fff; }
+.hero-pagina--basso { align-items: flex-end; padding-bottom: 3rem; }
+
+/* ---------- Titoli ---------- */
+.titolo-pagina {
+  font-family: var(--font-titoli);
+  font-weight: 400;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.05;
+}
+.titolo-sezione {
+  font-family: var(--font-titoli);
+  font-weight: 400;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.1;
+}
+.sottotitolo { font-style: italic; font-weight: 600; font-size: 1rem; }
+
+/* ---------- Blocchi immagine / testo ---------- */
+.blocco { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.blocco--stretto { padding: clamp(2rem, 4vw, 3rem) 0; }
+.foto { width: 100%; }
+.foto--verticale { aspect-ratio: 3 / 4; }
+.foto--quadrata { aspect-ratio: 1; }
+.foto--orizzontale { aspect-ratio: 4 / 3; }
+.foto--panoramica { aspect-ratio: 21 / 9; min-height: 220px; }
+.foto--striscia { aspect-ratio: 16 / 5; min-height: 180px; }
+
+/* ---------- Manifesto ---------- */
+.manifesto__titolo {
+  font-family: var(--font-titoli);
+  font-weight: 400;
+  color: var(--lime);
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  letter-spacing: .02em;
+  margin: 0;
+}
+.manifesto__motto { font-weight: 700; font-size: 1.05rem; }
+.valori { max-width: 820px; margin: 0 auto; text-align: center; }
+.valori dt {
+  color: var(--lime);
+  font-weight: 700;
+  font-size: 1rem;
+  margin-top: 1.6rem;
+}
+.valori dd { margin: .25rem 0 0; font-size: 1rem; line-height: 1.6; }
+
+/* ---------- Dati (dislivello / lunghezza / durata) ---------- */
+.dati {
+  display: grid;
+  gap: 2px;
+  background: rgba(255,255,255,.6);
+}
+.dati--colonna { grid-template-columns: 1fr; height: 100%; }
+.dati--riga { grid-template-columns: repeat(3, 1fr); }
+.dato {
+  background: var(--verde-menu);   /* la salvia chiara con testo bianco non era leggibile (2,6:1) */
+  color: #fff;
+  text-align: center;
+  padding: 1.4rem .75rem;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.dato__etichetta { font-family: var(--font-titoli); font-size: .9rem; letter-spacing: .06em; text-transform: uppercase; }
+.dato__valore { font-family: var(--font-titoli); font-size: clamp(1.15rem, 2.4vw, 1.5rem); margin-top: .35rem; }
+
+/* ---------- Mappa + altimetria (pagina Le Tappe) ---------- */
+.percorsi-mappa .mappa-percorso { aspect-ratio: 16 / 11; border: 0; }
+.percorsi-mappa .altimetria-box { aspect-ratio: auto; height: 260px; border: 1px solid #e3e3df; }
+
+/* ---------- Tappe con scheda (pagina Le Tappe) ---------- */
+.tappe-schede { background: var(--salvia-scura); padding: clamp(2.5rem, 5vw, 4rem) 0; }
+.tappe-schede .tappe-btn { border-color: #fff; color: #fff; }
+.tappe-schede .tappe-btn:hover:not(:disabled) { background: #fff; color: var(--testo); }
+.tappe-schede .tappe-track { --visibili: 2; --gap: 2rem; scrollbar-color: #fff transparent; }
+.tappe-schede .tappe-track::-webkit-scrollbar-thumb { background: #fff; }
+.scheda-tappa {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  text-align: left;
+  scroll-margin-top: 100px;
+}
+.scheda-tappa .media { grid-column: 1 / 2; grid-row: 1; aspect-ratio: 3 / 4; }
+.scheda-tappa__box {
+  grid-column: 2 / 3; grid-row: 1;
+  margin-left: -18%;
+  position: relative;
+  background: var(--terracotta);
+  color: #fff;
+  padding: 1.4rem 1.25rem;
+  font-family: var(--font-titoli);
+}
+.scheda-tappa__num { font-size: .9rem; letter-spacing: .1em; }
+.scheda-tappa__nome { font-size: 1rem; line-height: 1.3; letter-spacing: .03em; text-transform: uppercase; margin: .25rem 0 1rem; }
+.scheda-tappa__dato { font-size: 1rem; padding: .55rem 0; border-top: 1px solid rgba(255,255,255,.55); }
+.scheda-tappa__dato:first-of-type { border-top: 0; }
+.scheda-tappa:target .scheda-tappa__box { outline: 3px solid var(--lime); outline-offset: 4px; }
+@media (max-width: 991.98px) { .tappe-schede .tappe-track { --visibili: 1.6; } }
+@media (max-width: 575.98px) { .tappe-schede .tappe-track { --visibili: 1.1; --gap: 1rem; } }
+
+/* ---------- Itinerario: fisarmonica ---------- */
+.fisarmonica .accordion-item { background: transparent; border: 0; border-top: 1px solid rgba(255,255,255,.4); border-radius: 0; }
+.fisarmonica .accordion-item:last-child { border-bottom: 1px solid rgba(255,255,255,.4); }
+.fisarmonica .accordion-button {
+  background: transparent; color: #f3f1ec;
+  font-size: 1rem; padding: .8rem 0;
+  box-shadow: none;
+}
+.fisarmonica .accordion-button::after {           /* "+" al posto della freccia */
+  content: "+"; background: none;
+  font-size: 1.3rem; line-height: 1; width: auto; height: auto;
+  transform: none; transition: transform .2s;
+}
+.fisarmonica .accordion-button:not(.collapsed)::after { transform: rotate(45deg); }
+.fisarmonica .accordion-button:focus-visible { outline: 2px solid var(--lime); }
+.fisarmonica .accordion-body { padding: 0 0 1rem; font-size: 1rem; color: #e2e0da; }
+.fisarmonica ul { padding-left: 1.1rem; margin: 0; }
+
+/* Altri itinerari */
+.altri-itinerari a { color: inherit; text-decoration: none; display: block; }
+.altri-itinerari .media { aspect-ratio: 4 / 3; margin-bottom: .6rem; transition: opacity .2s; }
+.altri-itinerari a:hover .media { opacity: .85; }
+.altri-itinerari .is-corrente { pointer-events: none; }
+.altri-itinerari .is-corrente .media { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+.etichetta-prossimo { font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: #b8b6b0; }
+
+/* Segnaposto per contenuti in arrivo (visibile, così non si dimenticano) */
+.da-completare { border: 1px dashed currentColor; padding: .75rem 1rem; font-size: .95rem; }
+
+/* ---------- Territori ---------- */
+.indice-comuni { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+.indice-comuni a {
+  border: 1px solid var(--lime); color: var(--lime);
+  text-decoration: none; font-size: .85rem; letter-spacing: .06em;
+  padding: .4rem .7rem; text-transform: uppercase;
+  transition: background .2s, color .2s;
+}
+.indice-comuni a:hover, .indice-comuni a:focus-visible { background: var(--lime); color: var(--nero); }
+.parola-chiave {
+  font-family: var(--font-titoli);
+  font-weight: 400;
+  color: var(--lime);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  margin: 0;
+}
+.comune { padding: clamp(2.5rem, 6vw, 4.5rem) 0; scroll-margin-top: 100px; }
+.comune + .comune { border-top: 1px solid rgba(255,255,255,.12); }
+.comune__nome {
+  font-family: var(--font-titoli);
+  font-weight: 400;
+  color: var(--lime);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  margin-bottom: 1.25rem;
+}
+.torna-su { font-size: .95rem; color: inherit; }
+.torna-su:hover { opacity: 1; color: var(--lime); }
+
+/* Territori su pagina chiara: il lime su fondo chiaro non si legge (contrasto 1,3:1),
+   quindi titoli e indice passano a terracotta / nero */
+.pagina--chiara .comune__nome,
+.pagina--chiara .parola-chiave { color: var(--nero); }
+.pagina--chiara .indice-comuni a { border-color: var(--nero); color: var(--nero); }
+.pagina--chiara .indice-comuni a:hover,
+.pagina--chiara .indice-comuni a:focus-visible { background: var(--nero); color: var(--lime); }
+.pagina--chiara .comune + .comune { border-top-color: rgba(0,0,0,.1); }
+.pagina--chiara .torna-su:hover { color: var(--terracotta); }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767.98px) {
+  .hero-pagina { min-height: 60vh; }
+  .dati--riga { grid-template-columns: 1fr; }
+}
+@media (max-width: 575.98px) {
+  .percorsi-mappa .mappa-percorso { aspect-ratio: 4 / 5; }   /* mappa alta come l'anello: spazio per i nomi */
+  /* su telefono la scheda va sotto la foto, sovrapposta in parte */
+  .scheda-tappa { grid-template-columns: 1fr; }
+  .scheda-tappa .media { aspect-ratio: 4 / 3; }
+  .scheda-tappa__box { grid-column: 1; grid-row: 2; margin: -2.5rem 0 0 1.25rem; padding: 1rem 1.1rem; }
+}
+
+/* ---------- Luoghi (link sotto ogni comune e pagine luoghi/) ---------- */
+.luoghi { margin: 2rem 0 1.5rem; text-align: left; }
+.luoghi__titolo { font-family: var(--font-titoli); font-weight: 400; font-size: 1.25rem; margin-bottom: 1rem; }
+.luogo-card { display: block; color: inherit; text-decoration: none; }
+.luogo-card .media { display: block; margin-bottom: .5rem; transition: opacity .2s; }
+.luogo-card__nome {
+  display: inline-block;
+  font-family: var(--font-titoli);
+  font-size: 1.05rem;
+  border-bottom: 2px solid var(--terracotta);
+  padding-bottom: .1rem;
+}
+.luogo-card:hover .media { opacity: .85; }
+.luogo-card:hover .luogo-card__nome { color: var(--terracotta); }
+
+/* Briciole di pane */
+.briciole ol { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem .5rem; padding: 1.25rem 0 0; margin: 0; font-size: .95rem; }
+.briciole li + li::before { content: "›"; margin-right: .5rem; color: #595959; }
+.briciole a { color: inherit; }
+.briciole [aria-current] { color: #595959; }
+
+.titolo-sezione--piccolo { font-size: clamp(1.3rem, 2.5vw, 1.6rem); }
+.scheda-info dt { font-weight: 600; margin-top: 1rem; }
+.scheda-info dt:first-child { margin-top: 0; }
+.scheda-info dd { margin: .35rem 0 0; }
+
+/* Link "Scopri la tappa" nelle schede di tappe.html */
+.scheda-tappa__link {
+  display: inline-block; margin-top: .9rem;
+  color: #fff; font-weight: 500;
+  text-decoration: underline; text-underline-offset: .2em;
+}
+.scheda-tappa__link:hover { color: var(--lime); }
+/* briciole su pagina scura */
+.pagina--scura .briciole [aria-current],
+.pagina--scura .briciole li + li::before { color: #b8b6b0; }
+
+/* ---------- Testata con video (tappe, itinerari, anelli) ---------- */
+.hero-pagina--video { overflow: hidden; background-color: var(--nero); }
+.hero-pagina--video .bg-video { z-index: 0; }
+.hero-pagina--video::before { z-index: 1; }
+.hero-pagina--video .container { z-index: 2; }
+.hero-pagina--video .video-pausa { z-index: 3; bottom: 1.5rem; right: 1.5rem; }
+
+
+/* ============ Pagine a fondo chiaro (dal 03/11 tutte le pagine interne) ============ */
+.bg-crema { background: var(--crema); color: var(--testo); }
+.text-verde { color: var(--verde-menu); }
+.pagina--chiara .manifesto__titolo { color: var(--nero); }
+.pagina--chiara .valori dt { color: var(--terracotta); }   /* piccoli titoli: accento */
+.pagina--chiara .etichetta-prossimo { color: #595959; }
+/* fisarmonica */
+.pagina--chiara .fisarmonica .accordion-item { border-top-color: rgba(0,0,0,.2); }
+.pagina--chiara .fisarmonica .accordion-item:last-child { border-bottom-color: rgba(0,0,0,.2); }
+.pagina--chiara .fisarmonica .accordion-button { color: var(--testo); }
+.pagina--chiara .fisarmonica .accordion-button:focus-visible { outline-color: var(--terracotta); }
+.pagina--chiara .fisarmonica .accordion-body { color: #3a3a3a; }
+/* elenco tappe a scorrimento (tappe.html) */
+.pagina--chiara .tappe-schede { background: var(--crema); }
+.pagina--chiara .tappe-schede .tappe-btn { border-color: var(--nero); color: var(--nero); }
+.pagina--chiara .tappe-schede .tappe-btn:hover:not(:disabled) { background: var(--nero); color: #fff; }
+.pagina--chiara .tappe-schede .tappe-track { scrollbar-color: var(--nero) transparent; }
+.pagina--chiara .tappe-schede .tappe-track::-webkit-scrollbar-thumb { background: var(--nero); }
+.pagina--chiara .scheda-tappa:target .scheda-tappa__box { outline-color: var(--nero); }
+
+/* Crediti delle foto (pagine luoghi/): riga piccola sotto la galleria.
+   Obbligatori per le foto con licenza Creative Commons BY / BY-SA: autore, licenza, link alla fonte. */
+.crediti-foto { margin: .75rem 0 0; font-size: .8rem; line-height: 1.5; color: #595959; }
+.crediti-foto a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.crediti-foto a:hover, .crediti-foto a:focus-visible { color: var(--terracotta); }
+.da-completare-inline { border-bottom: 1px dashed currentColor; }
+
+/* Testi delle pagine luoghi/ (sottotitoli, elenchi, tabelle degli orari) */
+.luogo-testo h4, .scheda-info h4 { font-size: 1.05rem; font-weight: 600; margin: 1.25rem 0 .5rem; }
+.luogo-testo ul { padding-left: 1.2rem; }
+.luogo-testo li { margin-bottom: .35rem; }
+.scheda-info dd p { margin-bottom: .4rem; }
+.scheda-info dd ul { padding-left: 1.1rem; margin-bottom: .4rem; }
+.scheda-info dd a { overflow-wrap: anywhere; }
+.tabella-info { font-size: .9rem; margin: .4rem 0 .6rem; }
+.tabella-info th { font-weight: 600; }
+.scheda-info dd a, .luogo-testo a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.scheda-info dd a:hover, .luogo-testo a:hover { color: var(--terracotta); }

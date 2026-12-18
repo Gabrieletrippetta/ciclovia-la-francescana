@@ -1,0 +1,105 @@
+{
+ "titolo": "La Ciclostorica",
+ "gruppi": [
+  {
+   "nome": "Testata (in alto)",
+   "campi": {
+    "01_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclostorica-hero.jpg}}"
+    },
+    "01_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo principale",
+     "predefinito": "La Ciclostorica"
+    },
+    "01_03": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La Francescana – Ciclostorica dell’Umbria"
+    }
+   }
+  },
+  {
+   "nome": "Da qui è nata la Ciclovia",
+   "campi": {
+    "02_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/loghi/ciclostorica-scuro.png}}"
+    },
+    "02_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "La Francescana – Ciclostorica dell’Umbria"
+    },
+    "02_03": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "Da qui è nata la Ciclovia"
+    },
+    "02_04": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La Ciclovia La Francescana nasce da un’idea della <strong>Ciclostorica dell’Umbria</strong>, la pedalata d’epoca che dal 2015 porta ogni anno a Foligno appassionati di bici storiche da tutta Italia."
+    },
+    "02_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "È una manifestazione non competitiva: si pedala su biciclette costruite fino al 1987, spesso con abiti d’epoca, tra i borghi della Valle Umbra. Tre percorsi ad anello, da 33, 53 e 80 km, partono dalla piazza di Foligno e passano tra gli altri per Montefalco e Bevagna, con soste nelle piazze storiche e nelle cantine per assaggiare Sagrantino, olio e prodotti del territorio. Ogni partecipante riceve un “passaporto” da timbrare ai ristori."
+    },
+    "02_06": {
+     "tipo": "testo",
+     "etichetta": "Testo 3",
+     "predefinito": "Da completare con la Ciclostorica: come e quando è nata l’idea della Ciclovia, chi la organizza, date della prossima edizione."
+    },
+    "02_07": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Visita il sito della Ciclostorica<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span>"
+    },
+    "02_08": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "https://lafrancescana.it/"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 3",
+   "campi": {
+    "03_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclostorica-1.jpg}}"
+    },
+    "03_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Ciclisti e un biciclo d’epoca lungo una strada di campagna, in bianco e nero"
+    },
+    "03_03": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 2",
+     "predefinito": "{{asset:assets/img/ciclostorica-2.jpg}}"
+    },
+    "03_04": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
+     "predefinito": "Un gruppo di partecipanti, anche in carrozzina e in triciclo, lungo una strada tra gli ulivi, in bianco e nero"
+    },
+    "03_05": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 3",
+     "predefinito": "{{asset:assets/img/ciclostorica-3.jpg}}"
+    },
+    "03_06": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 3",
+     "predefinito": "Ciclisti in posa in una piazza prima della partenza, in bianco e nero"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "titolo": "La Ciclovia",
+ "gruppi": [
+  {
+   "nome": "Testata (in alto)",
+   "campi": {
+    "01_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclovia-hero.jpg}}"
+    },
+    "01_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo principale",
+     "predefinito": "La Ciclovia"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 2: «La Ciclovia La Francescana è un autentico Par…»",
+   "campi": {
+    "02_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclovia-colline.jpg}}"
+    },
+    "02_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Ruota e pedali di una bicicletta tra l’erba alta"
+    },
+    "02_03": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La Ciclovia La Francescana è un autentico Parco dell’Uomo: 185 chilometri complessivi nel cuore dell’Umbria, lungo un itinerario che attraversa un territorio vivo, plasmato nei secoli dal dialogo profondo tra comunità, natura e paesaggio. Un equilibrio fragile e prezioso, in cui la presenza umana non ha soltanto lasciato tracce, ma ha contribuito a disegnare una geografia fatta di borghi, campi coltivati, strade storiche e orizzonti che conservano intatta la memoria dei luoghi."
+    }
+   }
+  },
+  {
+   "nome": "Sezione 3",
+   "campi": {
+    "03_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclovia-paesaggio.jpg}}"
+    },
+    "03_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Vigneti in autunno e colline coperte di ulivi"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 4: «Più che un itinerario cicloturistico, La Fran…»",
+   "campi": {
+    "04_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Più che un itinerario cicloturistico, La Francescana è un invito a entrare in relazione con sé stessi e con il territorio. L’anello non è solo una strada da percorrere al ritmo lento della due ruote, ma un territorio da incontrare e, se pur temporaneamente, da abitare. Gli spazi invitano ad entrare in sintonia con noi stessi e con ciò che ci circonda, a cogliere sfumature, ascoltare e riconoscere il valore di un patrimonio diffuso fatto tanto di bellezza naturale quanto di cultura e identità. Un invito a intraprendere un viaggio che guarda alla profondità del nostro animo, sulle strade di San Francesco per trovare equilibrio con noi stessi e con l’ambiente circostante."
+    }
+   }
+  },
+  {
+   "nome": "Sezione 5: «L’accessibilità è parte integrante di questa …»",
+   "campi": {
+    "05_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "L’accessibilità è parte integrante di questa visione. Il percorso si articola in itinerari con differenti livelli di difficoltà, pensati per rispondere alle esigenze di famiglie, cicloturisti esperti e semplici appassionati delle due ruote. Alcuni tratti e itinerari sono inoltre adatti alla fruizione da parte delle persone con disabilità, nella prospettiva di un turismo più inclusivo, capace di ampliare le possibilità di vivere il paesaggio e condividere l’esperienza del viaggio."
+    },
+    "05_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclovia-incontri.jpg}}"
+    },
+    "05_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Due persone in carrozzina con handbike si incontrano in una piazza"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 6",
+   "campi": {
+    "06_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclovia-eremo.jpg}}"
+    },
+    "06_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Eremo tra i boschi"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 7: «La Francescana è concepita per immergersi nel…»",
+   "campi": {
+    "07_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La Francescana è concepita per immergersi nell’unico mare di questa regione: un mare verde, senza confini, fatto di boschi, valli, prati, oliveti e vigneti. Un paesaggio che si trasforma a ogni curva, alternando aperture panoramiche e scorci raccolti, silenzi rurali e piazze animate, profumi della terra e sapori della tradizione."
+    }
+   }
+  },
+  {
+   "nome": "Sezione 8: «La ciclovia è una geografia del cuore, dove o…»",
+   "campi": {
+    "08_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclovia-assisi.jpg}}"
+    },
+    "08_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Veduta di Assisi e della valle tra il verde"
+    },
+    "08_03": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La ciclovia è una geografia del cuore, dove ogni pedalata rappresenta un avanzamento nello spazio, ma anche un movimento interiore. Il viaggio diventa esperienza sensoriale e occasione di incontro: con i prodotti del territorio, con antichi paesi, con la biodiversità, con le gemme nascoste di un vasto patrimonio culturale e, soprattutto, con le comunità che custodiscono e rinnovano quotidianamente l’identità di questi luoghi."
+    },
+    "08_04": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "La Francescana invita a immergersi in questa bellezza senza fretta, riscoprendo il senso autentico del viaggiare: non soltanto raggiungere una meta, ma lasciarsi attraversare dal paesaggio."
+    }
+   }
+  },
+  {
+   "nome": "Sezione 9: «La Ciclovia nasce da un’idea della Ciclostori…»",
+   "campi": {
+    "09_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La Ciclovia nasce da un’idea della <strong>Ciclostorica dell’Umbria</strong>, la pedalata d’epoca che ogni anno attraversa la Valle Umbra."
+    },
+    "09_02": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Scopri la Ciclostorica"
+    },
+    "09_03": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{link:ciclostorica.html}}"
+    }
+   }
+  },
+  {
+   "nome": "Manifesto",
+   "campi": {
+    "10_01": {
+     "tipo": "riga",
+     "etichetta": "Titolo",
+     "predefinito": "MANIFESTO"
+    },
+    "10_02": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Cioè quello in cui crediamo e che mettiamo in pratica insieme a te."
+    },
+    "10_03": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/ciclovia-bosco.jpg}}"
+    },
+    "10_04": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Gruppo di ciclisti su una strada sterrata tra gli alberi"
+    },
+    "10_05": {
+     "tipo": "testo",
+     "etichetta": "Testo 2",
+     "predefinito": "Lentius, Profundius, Suavius"
+    },
+    "10_06": {
+     "tipo": "testo",
+     "etichetta": "Testo 3",
+     "predefinito": "Più lenti invece che più veloci, più in profondità invece che più in alto, più dolcemente invece che con più forza. Rallentiamo ed impariamo a guardarci intorno.<br/> Cambiamo il modo di muoverci, mettendo al centro di tutto la ricerca dell’armonia con noi stessi e con il pianeta.<br/> Muovendoti lentamente nel territorio de La Francescana ritornerai a capire te stesso e a vedere ciò che la velocità di tutti i giorni non ti permette di fare.<br/> È il Rispetto il valore su cui si gioca il futuro dell’umanità. Rispetto verso la Terra e la Natura. Rispetto verso la gente tutta."
+    },
+    "10_07": {
+     "tipo": "riga",
+     "etichetta": "Voce",
+     "predefinito": "Rispetta"
+    },
+    "10_08": {
+     "tipo": "testo",
+     "etichetta": "Valore",
+     "predefinito": "Mentre vai in bicicletta rispetta l’ambiente, te stesso ed anche gli altri. Con il tuo comportamento positivo e virtuoso contribuisci ad una economia sostenibile."
+    },
+    "10_09": {
+     "tipo": "riga",
+     "etichetta": "Voce 2",
+     "predefinito": "Scopri"
+    },
+    "10_10": {
+     "tipo": "testo",
+     "etichetta": "Valore 2",
+     "predefinito": "Scopri luoghi incontaminati immersi nella natura, dove ogni dettaglio ti parla di bellezza."
+    },
+    "10_11": {
+     "tipo": "riga",
+     "etichetta": "Voce 3",
+     "predefinito": "Esplora"
+    },
+    "10_12": {
+     "tipo": "testo",
+     "etichetta": "Valore 3",
+     "predefinito": "Scarica le tracce GPX e vivi la tua esperienza in autonomia alla ricerca di antichi borghi e città ricchi di cultura, arte, storia, enogastronomia."
+    },
+    "10_13": {
+     "tipo": "riga",
+     "etichetta": "Voce 4",
+     "predefinito": "Gusta"
+    },
+    "10_14": {
+     "tipo": "testo",
+     "etichetta": "Valore 4",
+     "predefinito": "Muoviti con la tua bici nel territorio, fermati nelle cantine, nei frantoi, nei laboratori di prodotti tipici segnalati e gusta la tua esperienza fino in fondo."
+    },
+    "10_15": {
+     "tipo": "riga",
+     "etichetta": "Voce 5",
+     "predefinito": "Pedala"
+    },
+    "10_16": {
+     "tipo": "testo",
+     "etichetta": "Valore 5",
+     "predefinito": "Pedala lentamente e guardati intorno nel bellissimo territorio della Valle Umbra, ricompreso tra le città di Assisi e Spoleto."
+    },
+    "10_17": {
+     "tipo": "riga",
+     "etichetta": "Voce 6",
+     "predefinito": "Vivi"
+    },
+    "10_18": {
+     "tipo": "testo",
+     "etichetta": "Valore 6",
+     "predefinito": "Soltanto ascoltando il tuo respiro, muovendoti lentamente, parlando con te stesso, con le persone che ami e con quelle che incontrerai nel tuo viaggio riscoprirai la bellezza di vivere. Soltanto tu sei il protagonista di questa esperienza."
+    },
+    "10_19": {
+     "tipo": "testo",
+     "etichetta": "Testo 4",
+     "predefinito": "<a class=\"btn btn-fr\" href=\"{{link:tappe.html}}\">Scopri le tappe</a> <a class=\"btn btn-fr\" download=\"\" href=\"{{asset:assets/gpx/la-francescana.gpx}}\">Scarica la traccia GPX</a>"
+    }
+   }
+  }
+ ]
+}

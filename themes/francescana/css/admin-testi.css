@@ -1,0 +1,9 @@
+.fr-testi__intro { margin: 8px 0 14px; }
+.fr-testi__gruppo { border: 1px solid #dcdcde; border-radius: 4px; margin-bottom: 10px; background: #fff; }
+.fr-testi__gruppo > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; font-size: 14px; }
+.fr-testi__gruppo > summary span { color: #787c82; font-weight: 400; }
+.fr-testi__gruppo[open] > summary { border-bottom: 1px solid #dcdcde; }
+.fr-testi__campi { display: grid; gap: 14px; padding: 14px; }
+.fr-testi__campo label { display: block; font-weight: 600; margin-bottom: 4px; }
+.fr-immagine { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.fr-immagine img { width: 160px; height: 100px; object-fit: cover; border-radius: 3px; background: #f0f0f1; }

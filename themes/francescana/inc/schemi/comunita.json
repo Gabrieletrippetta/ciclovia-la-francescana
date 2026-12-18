@@ -1,0 +1,100 @@
+{
+ "titolo": "Le Comunità",
+ "gruppi": [
+  {
+   "nome": "Testata (in alto)",
+   "campi": {
+    "01_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/comunita-hero.jpg}}"
+    },
+    "01_02": {
+     "tipo": "riga",
+     "etichetta": "Titolo principale",
+     "predefinito": "Le Comunità"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 2: «Colline, valli e montagne hanno plasmato nel …»",
+   "campi": {
+    "02_01": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/comunita-ritratto.jpg}}"
+    },
+    "02_02": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Una ciclista sorridente davanti a una chiesa in pietra, in bianco e nero"
+    },
+    "02_03": {
+     "tipo": "immagine",
+     "etichetta": "Immagine 2",
+     "predefinito": "{{asset:assets/img/comunita-borgo.jpg}}"
+    },
+    "02_04": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
+     "predefinito": "Borgo di montagna lungo un torrente"
+    },
+    "02_05": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "Colline, valli e montagne hanno plasmato nel tempo piccoli borghi e città, dando vita a comunità ricche di storia, tradizioni e memorie da custodire e tramandare.<br/> Percorrere la Ciclovia Francescana in bicicletta significa lasciarsi guidare alla scoperta di un territorio attraverso le sue persone, i loro volti, i gesti quotidiani e gli incontri che rendono ogni tappa un’esperienza unica."
+    }
+   }
+  },
+  {
+   "nome": "Sezione 3: «La vera bellezza della Ciclovia La Francescan…»",
+   "campi": {
+    "03_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La vera bellezza della Ciclovia La Francescana risiede proprio nella possibilità di conoscere questi luoghi attraverso chi li abita. Ognuno dei dodici comuni attraversati custodisce un patrimonio fatto di paesaggi, cultura, sapori e tradizioni, espressione di identità locali che si intrecciano e si arricchiscono a vicenda."
+    },
+    "03_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/comunita-rievocazione.jpg}}"
+    },
+    "03_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Rievocazione storica a lume di candela"
+    }
+   }
+  },
+  {
+   "nome": "Sezione 4: «La ciclovia diventa così un filo che unisce p…»",
+   "campi": {
+    "04_01": {
+     "tipo": "testo",
+     "etichetta": "Testo",
+     "predefinito": "La ciclovia diventa così un filo che unisce persone e territori, mettendo in relazione chi arriva con chi vive questi luoghi ogni giorno, chi desidera scoprire con chi ha una storia da raccontare. Un’opportunità per valorizzare le peculiarità di ogni comunità, favorire nuovi legami e promuovere un turismo più consapevole e partecipato, capace di generare valore condiviso e offrire a chi visita questi territori un’esperienza autentica, fatta di incontri, scoperta e appartenenza."
+    },
+    "04_02": {
+     "tipo": "immagine",
+     "etichetta": "Immagine",
+     "predefinito": "{{asset:assets/img/comunita-telaio.jpg}}"
+    },
+    "04_03": {
+     "tipo": "riga",
+     "etichetta": "Descrizione dell’immagine (per chi non vede)",
+     "predefinito": "Mani al lavoro su un telaio tradizionale"
+    },
+    "04_04": {
+     "tipo": "riga",
+     "etichetta": "Pulsante (testo)",
+     "predefinito": "Scopri i territori"
+    },
+    "04_05": {
+     "tipo": "link",
+     "etichetta": "Pulsante (indirizzo)",
+     "predefinito": "{{link:territori.html}}"
+    }
+   }
+  }
+ ]
+}
