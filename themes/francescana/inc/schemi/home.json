@@ -669,125 +669,125 @@
      "etichetta": "Sottotitolo",
      "predefinito": "I Comuni della Ciclovia"
     },
-    "piede_01_12": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 5",
-     "predefinito": "{{asset:assets/img/loghi/comune-foligno.png}}"
-    },
-    "piede_01_13": {
-     "tipo": "riga",
-     "etichetta": "Testo 2",
-     "predefinito": "Foligno"
-    },
-    "piede_01_14": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 6",
-     "predefinito": "{{asset:assets/img/loghi/comune-trevi.png}}"
-    },
-    "piede_01_15": {
-     "tipo": "riga",
-     "etichetta": "Testo 3",
-     "predefinito": "Trevi"
-    },
-    "piede_01_16": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 7",
-     "predefinito": "{{asset:assets/img/loghi/comune-campello-sul-clitunno.png}}"
-    },
-    "piede_01_17": {
-     "tipo": "riga",
-     "etichetta": "Testo 4",
-     "predefinito": "Campello sul Clitunno"
-    },
-    "piede_01_18": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 8",
-     "predefinito": "{{asset:assets/img/loghi/comune-spoleto.png}}"
-    },
-    "piede_01_19": {
-     "tipo": "riga",
-     "etichetta": "Testo 5",
-     "predefinito": "Spoleto"
-    },
-    "piede_01_20": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 9",
-     "predefinito": "{{asset:assets/img/loghi/comune-castel-ritaldi.png}}"
-    },
-    "piede_01_21": {
-     "tipo": "riga",
-     "etichetta": "Testo 6",
-     "predefinito": "Castel Ritaldi"
-    },
-    "piede_01_22": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 10",
-     "predefinito": "{{asset:assets/img/loghi/comune-giano-dell-umbria.png}}"
-    },
-    "piede_01_23": {
-     "tipo": "riga",
-     "etichetta": "Testo 7",
-     "predefinito": "Giano dell’Umbria"
-    },
-    "piede_01_24": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 11",
-     "predefinito": "{{asset:assets/img/loghi/comune-gualdo-cattaneo.png}}"
-    },
-    "piede_01_25": {
-     "tipo": "riga",
-     "etichetta": "Testo 8",
-     "predefinito": "Gualdo Cattaneo"
-    },
-    "piede_01_26": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 12",
-     "predefinito": "{{asset:assets/img/loghi/comune-montefalco.png}}"
-    },
-    "piede_01_27": {
-     "tipo": "riga",
-     "etichetta": "Testo 9",
-     "predefinito": "Montefalco"
-    },
-    "piede_01_28": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 13",
-     "predefinito": "{{asset:assets/img/loghi/comune-bevagna.png}}"
-    },
-    "piede_01_29": {
-     "tipo": "riga",
-     "etichetta": "Testo 10",
-     "predefinito": "Bevagna"
-    },
-    "piede_01_30": {
-     "tipo": "immagine",
-     "etichetta": "Immagine 14",
-     "predefinito": "{{asset:assets/img/loghi/comune-cannara.png}}"
-    },
-    "piede_01_31": {
-     "tipo": "riga",
-     "etichetta": "Testo 11",
-     "predefinito": "Cannara"
-    },
     "piede_01_32": {
      "tipo": "immagine",
-     "etichetta": "Immagine 15",
+     "etichetta": "Assisi: stemma",
      "predefinito": "{{asset:assets/img/loghi/comune-assisi.png}}"
     },
     "piede_01_33": {
      "tipo": "riga",
-     "etichetta": "Testo 12",
+     "etichetta": "Assisi: nome",
      "predefinito": "Assisi"
+    },
+    "piede_01_28": {
+     "tipo": "immagine",
+     "etichetta": "Bevagna: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-bevagna.png}}"
+    },
+    "piede_01_29": {
+     "tipo": "riga",
+     "etichetta": "Bevagna: nome",
+     "predefinito": "Bevagna"
+    },
+    "piede_01_16": {
+     "tipo": "immagine",
+     "etichetta": "Campello sul Clitunno: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-campello-sul-clitunno.png}}"
+    },
+    "piede_01_17": {
+     "tipo": "riga",
+     "etichetta": "Campello sul Clitunno: nome",
+     "predefinito": "Campello sul Clitunno"
+    },
+    "piede_01_30": {
+     "tipo": "immagine",
+     "etichetta": "Cannara: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-cannara.png}}"
+    },
+    "piede_01_31": {
+     "tipo": "riga",
+     "etichetta": "Cannara: nome",
+     "predefinito": "Cannara"
+    },
+    "piede_01_20": {
+     "tipo": "immagine",
+     "etichetta": "Castel Ritaldi: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-castel-ritaldi.png}}"
+    },
+    "piede_01_21": {
+     "tipo": "riga",
+     "etichetta": "Castel Ritaldi: nome",
+     "predefinito": "Castel Ritaldi"
+    },
+    "piede_01_12": {
+     "tipo": "immagine",
+     "etichetta": "Foligno: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-foligno.png}}"
+    },
+    "piede_01_13": {
+     "tipo": "riga",
+     "etichetta": "Foligno: nome",
+     "predefinito": "Foligno"
+    },
+    "piede_01_22": {
+     "tipo": "immagine",
+     "etichetta": "Giano dell’Umbria: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-giano-dell-umbria.png}}"
+    },
+    "piede_01_23": {
+     "tipo": "riga",
+     "etichetta": "Giano dell’Umbria: nome",
+     "predefinito": "Giano dell’Umbria"
+    },
+    "piede_01_24": {
+     "tipo": "immagine",
+     "etichetta": "Gualdo Cattaneo: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-gualdo-cattaneo.png}}"
+    },
+    "piede_01_25": {
+     "tipo": "riga",
+     "etichetta": "Gualdo Cattaneo: nome",
+     "predefinito": "Gualdo Cattaneo"
+    },
+    "piede_01_26": {
+     "tipo": "immagine",
+     "etichetta": "Montefalco: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-montefalco.png}}"
+    },
+    "piede_01_27": {
+     "tipo": "riga",
+     "etichetta": "Montefalco: nome",
+     "predefinito": "Montefalco"
     },
     "piede_01_34": {
      "tipo": "immagine",
-     "etichetta": "Immagine 16",
+     "etichetta": "Spello: stemma",
      "predefinito": "{{asset:assets/img/loghi/comune-spello.png}}"
     },
     "piede_01_35": {
      "tipo": "riga",
-     "etichetta": "Testo 13",
+     "etichetta": "Spello: nome",
      "predefinito": "Spello"
+    },
+    "piede_01_18": {
+     "tipo": "immagine",
+     "etichetta": "Spoleto: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-spoleto.png}}"
+    },
+    "piede_01_19": {
+     "tipo": "riga",
+     "etichetta": "Spoleto: nome",
+     "predefinito": "Spoleto"
+    },
+    "piede_01_14": {
+     "tipo": "immagine",
+     "etichetta": "Trevi: stemma",
+     "predefinito": "{{asset:assets/img/loghi/comune-trevi.png}}"
+    },
+    "piede_01_15": {
+     "tipo": "riga",
+     "etichetta": "Trevi: nome",
+     "predefinito": "Trevi"
     }
    }
   },

@@ -27,20 +27,33 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </ul>
 </div>
 </div>
-<h3 class="partner__titolo mt-4 mt-lg-5"><?php fr_t( 'piede_01_11' ); ?></h3>
+<h3 class="partner__titolo text-center mt-4 mt-lg-5"><?php fr_t( 'piede_01_11' ); ?></h3>
 <ul class="partner__comuni">
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_12' ); ?>"/><span><?php fr_t( 'piede_01_13' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_14' ); ?>"/><span><?php fr_t( 'piede_01_15' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_16' ); ?>"/><span><?php fr_t( 'piede_01_17' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_18' ); ?>"/><span><?php fr_t( 'piede_01_19' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_20' ); ?>"/><span><?php fr_t( 'piede_01_21' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_22' ); ?>"/><span><?php fr_t( 'piede_01_23' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_24' ); ?>"/><span><?php fr_t( 'piede_01_25' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_26' ); ?>"/><span><?php fr_t( 'piede_01_27' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_28' ); ?>"/><span><?php fr_t( 'piede_01_29' ); ?></span></li>
-<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_30' ); ?>"/><span><?php fr_t( 'piede_01_31' ); ?></span></li>
+<!-- Comuni in ordine alfabetico: per cambiare l’ordine sposta insieme commento e riga <li>. -->
+<!-- Assisi -->
 <li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_32' ); ?>"/><span><?php fr_t( 'piede_01_33' ); ?></span></li>
+<!-- Bevagna -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_28' ); ?>"/><span><?php fr_t( 'piede_01_29' ); ?></span></li>
+<!-- Campello sul Clitunno -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_16' ); ?>"/><span><?php fr_t( 'piede_01_17' ); ?></span></li>
+<!-- Cannara -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_30' ); ?>"/><span><?php fr_t( 'piede_01_31' ); ?></span></li>
+<!-- Castel Ritaldi -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_20' ); ?>"/><span><?php fr_t( 'piede_01_21' ); ?></span></li>
+<!-- Foligno -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_12' ); ?>"/><span><?php fr_t( 'piede_01_13' ); ?></span></li>
+<!-- Giano dell’Umbria -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_22' ); ?>"/><span><?php fr_t( 'piede_01_23' ); ?></span></li>
+<!-- Gualdo Cattaneo -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_24' ); ?>"/><span><?php fr_t( 'piede_01_25' ); ?></span></li>
+<!-- Montefalco -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_26' ); ?>"/><span><?php fr_t( 'piede_01_27' ); ?></span></li>
+<!-- Spello -->
 <li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_34' ); ?>"/><span><?php fr_t( 'piede_01_35' ); ?></span></li>
+<!-- Spoleto -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_18' ); ?>"/><span><?php fr_t( 'piede_01_19' ); ?></span></li>
+<!-- Trevi -->
+<li><img alt="" class="partner__stemma" loading="lazy" src="<?php fr_img_e( 'piede_01_14' ); ?>"/><span><?php fr_t( 'piede_01_15' ); ?></span></li>
 </ul>
 </div>
 </section>
