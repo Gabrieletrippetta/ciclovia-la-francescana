@@ -124,6 +124,22 @@ function fr_alt_e( $k ) {
 	echo esc_attr( fr_testo_alt( $k ) );
 }
 
+/**
+ * Video di sfondo muto e in loop (come in home), se il campo video è compilato.
+ * La foto del campo $k_foto resta come anteprima e come riserva.
+ */
+function fr_video_sfondo( $k_video, $k_foto ) {
+	$v = fr_valore( $k_video );
+	if ( ! $v ) {
+		return;
+	}
+	printf(
+		'<video class="bg-video" autoplay muted loop playsinline preload="metadata" poster="%1$s" aria-hidden="true"><source src="%2$s" type="video/mp4"></video>',
+		esc_url( fr_valore( $k_foto ) ),
+		esc_url( $v )
+	);
+}
+
 /** Elenco dei luoghi di un Comune (pagina I Territori): automatico, in ordine. */
 function fr_luoghi_comune( $slug, $colonne = '' ) {
 	$term = get_term_by( 'slug', $slug, 'comune' );

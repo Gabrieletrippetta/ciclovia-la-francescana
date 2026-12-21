@@ -4,6 +4,12 @@
   {
    "nome": "Testata (in alto)",
    "campi": {
+    "video_testata": {
+     "tipo": "video",
+     "etichetta": "Video della testata",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "01_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -84,6 +90,12 @@
      "etichetta": "Titolo",
      "predefinito": "Foligno"
     },
+    "video_foligno": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "04_02": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -123,6 +135,12 @@
      "tipo": "riga",
      "etichetta": "Titolo",
      "predefinito": "Trevi"
+    },
+    "video_trevi": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
     },
     "05_02": {
      "tipo": "immagine",
@@ -164,6 +182,12 @@
      "etichetta": "Titolo",
      "predefinito": "Campello sul Clitunno"
     },
+    "video_campello-sul-clitunno": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "06_02": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -203,6 +227,12 @@
      "tipo": "riga",
      "etichetta": "Titolo",
      "predefinito": "Spoleto"
+    },
+    "video_spoleto": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
     },
     "07_02": {
      "tipo": "immagine",
@@ -244,6 +274,12 @@
      "etichetta": "Titolo",
      "predefinito": "Castel Ritaldi"
     },
+    "video_castel-ritaldi": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "08_02": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -283,6 +319,12 @@
      "tipo": "riga",
      "etichetta": "Titolo",
      "predefinito": "Giano dell’Umbria"
+    },
+    "video_giano-dell-umbria": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
     },
     "09_02": {
      "tipo": "immagine",
@@ -324,6 +366,12 @@
      "etichetta": "Titolo",
      "predefinito": "Gualdo Cattaneo"
     },
+    "video_gualdo-cattaneo": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "10_02": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -363,6 +411,12 @@
      "tipo": "riga",
      "etichetta": "Titolo",
      "predefinito": "Montefalco"
+    },
+    "video_montefalco": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
     },
     "11_02": {
      "tipo": "immagine",
@@ -404,6 +458,12 @@
      "etichetta": "Titolo",
      "predefinito": "Bevagna"
     },
+    "video_bevagna": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "12_02": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -443,6 +503,12 @@
      "tipo": "riga",
      "etichetta": "Titolo",
      "predefinito": "Cannara"
+    },
+    "video_cannara": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
     },
     "13_02": {
      "tipo": "immagine",
@@ -484,6 +550,12 @@
      "etichetta": "Titolo",
      "predefinito": "Assisi"
     },
+    "video_assisi": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "14_02": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -523,6 +595,12 @@
      "tipo": "riga",
      "etichetta": "Titolo",
      "predefinito": "Spello"
+    },
+    "video_spello": {
+     "tipo": "video",
+     "etichetta": "Video (al posto della foto)",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
     },
     "15_02": {
      "tipo": "immagine",

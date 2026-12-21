@@ -70,3 +70,7 @@
 .paginazione .page-numbers.current,
 .paginazione a.page-numbers:hover { background: var(--nero); color: #fff; }
 .paginazione .page-numbers.dots { border: 0; }
+
+/* Foto che diventano video in loop (pagina I Territori) */
+.media--video { position: relative; overflow: hidden; }
+.media--video .bg-video { z-index: 0; }
