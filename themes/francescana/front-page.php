@@ -38,7 +38,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php endif; ?>
 <?php if ( fr_mostra( 'mostra_04' ) ) : ?>
 <!-- ============ MAPPA + ALTIMETRIA (interattive, collegate) ============ -->
-<section class="mappa bg-grigio py-5" id="mappa">
+<section class="mappa bg-grigio py-5<?php fr_filigrana( 'filigrana_04' ); ?>" id="mappa">
 <div class="container">
 <img alt="" class="tau-logo tau-logo--dark mb-4" height="598" src="<?php fr_asset_e( 'assets/img/logo/logo-ciclovia-nero-600.png' ); ?>" width="600"/>
 <div class="row g-4">
@@ -70,7 +70,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php endif; ?>
 <?php if ( fr_mostra( 'mostra_05' ) ) : ?>
 <!-- ============ LE TAPPE (scorrimento orizzontale) ============ -->
-<section class="tappe py-5 filigrana filigrana--sx" id="tappe">
+<section class="tappe py-5<?php fr_filigrana( 'filigrana_05' ); ?>" id="tappe">
 <div class="container">
 <div class="d-flex align-items-end justify-content-between mb-4">
 <h2 class="display-title mb-0" data-animate="fadeInLeft"><?php fr_t( '05_01' ); ?></h2>
@@ -87,7 +87,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php if ( fr_mostra( 'mostra_06' ) ) : ?>
 <!-- ============ ITINERARI D'ISPIRAZIONE (video) ============ -->
 <section class="itinerari py-5" id="itinerari">
-<div class="container-fluid px-0 filigrana filigrana--dx">
+<div class="container-fluid px-0<?php fr_filigrana( 'filigrana_06' ); ?>">
 <img alt="" class="tau-logo tau-logo--dark ms-3 ms-md-4 mb-3" height="598" src="<?php fr_asset_e( 'assets/img/logo/logo-ciclovia-nero-600.png' ); ?>" width="600"/>
 <div class="row g-0 align-items-center">
 <div class="col-lg-7" data-animate="fadeInLeft">
@@ -111,7 +111,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php if ( fr_mostra( 'mostra_07' ) ) : ?>
 <!-- ============ I SEGNALI DELLA CICLOVIA ============
      Tre immagini con didascalia. Testi e foto: Pagine › Home › "I segnali della ciclovia". -->
-<section class="segnali py-5" id="segnali">
+<section class="segnali py-5<?php fr_filigrana( 'filigrana_07' ); ?>" id="segnali">
 <div class="container">
 <h2 class="display-title display-title--sm text-center mb-4" data-animate="fadeInDown"><?php fr_t( 'segnali_01' ); ?></h2>
 <ul class="row g-3 g-md-4 list-unstyled mb-0">
@@ -127,7 +127,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php endif; ?>
 <?php if ( fr_mostra( 'mostra_08' ) ) : ?>
 <!-- ============ ABITA ============ -->
-<section class="abita py-5" id="abita">
+<section class="abita py-5<?php fr_filigrana( 'filigrana_08' ); ?>" id="abita">
 <div class="container">
 <h2 class="abita__title text-center" data-animate="fadeInDown"><?php fr_t( '07_01' ); ?></h2>
 <p class="abita__sub text-center mt-3 mb-0"><?php fr_t( '07_02' ); ?></p>
@@ -164,7 +164,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php endif; ?>
 <?php if ( fr_mostra( 'mostra_09' ) ) : ?>
 <!-- ============ LE COMUNITÀ ============ -->
-<section class="comunita" id="comunita">
+<section class="comunita<?php fr_filigrana( 'filigrana_09' ); ?>" id="comunita">
 <div class="media media--section comunita__hero" style="background-image:url('<?php fr_img_e( '08_01' ); ?>')">
 <div class="container position-relative">
 <h2 class="display-title text-white" data-animate="fadeInLeft"><?php fr_t( '08_02' ); ?></h2>
@@ -180,7 +180,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php endif; ?>
 <?php if ( fr_mostra( 'mostra_10' ) ) : ?>
 <!-- ============ NOTIZIE ============ -->
-<section class="notizie py-5" id="notizie">
+<section class="notizie py-5<?php fr_filigrana( 'filigrana_10' ); ?>" id="notizie">
 <div class="container">
 <div class="row g-3">
 <div class="col-6 col-md-3" data-animate="fadeInUp">
@@ -212,7 +212,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php endif; ?>
 <?php if ( fr_mostra( 'mostra_11' ) ) : ?>
 <!-- ============ BACHECA DEI SORRISI (video con audio) ============ -->
-<section class="sorrisi pb-5" id="sorrisi">
+<section class="sorrisi pb-5<?php fr_filigrana( 'filigrana_11' ); ?>" id="sorrisi">
 <div class="container text-center">
 <h2 class="display-title mb-4" data-animate="fadeInDown"><?php fr_t( '10_01' ); ?></h2>
 <div class="sorrisi__video mx-auto" data-animate="zoomIn">
@@ -250,7 +250,7 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php endif; ?>
 <?php if ( fr_mostra( 'mostra_13' ) ) : ?>
 <!-- ============ UN TIMBRO PER OGNI TAPPA ============ -->
-<section class="timbri py-5" id="timbri">
+<section class="timbri py-5<?php fr_filigrana( 'filigrana_13' ); ?>" id="timbri">
 <div class="container">
 <img alt="" class="tau-logo tau-logo--dark mb-3" height="598" src="<?php fr_asset_e( 'assets/img/logo/logo-ciclovia-nero-600.png' ); ?>" width="600"/>
 <div class="row g-4 align-items-center">

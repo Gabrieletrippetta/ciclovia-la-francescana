@@ -101,6 +101,13 @@ function fr_t( $k ) {
 function fr_mostra( $k ) {
 	return '0' !== (string) fr_valore( $k );
 }
+/** Classi del logo in filigrana (campo "Logo in filigrana": nessuno, a destra, a sinistra). */
+function fr_filigrana( $k ) {
+	$v = fr_valore( $k );
+	if ( in_array( $v, array( 'dx', 'sx' ), true ) ) {
+		echo ' filigrana filigrana--' . esc_attr( $v );
+	}
+}
 function fr_u( $k ) {
 	echo esc_url( fr_valore( $k ) );
 }

@@ -66,6 +66,14 @@ function fr_testi_meta_box( $post, $box ) {
 						echo '<p class="description">' . esc_html( $c['aiuto'] ) . '</p>';
 					}
 					break;
+				case 'scelta':
+					$v = $salvato ? $valori[ $k ] : $pred;
+					printf( '<select id="%s" name="%s">', esc_attr( $id ), esc_attr( $nome ) );
+					foreach ( $c['opzioni'] as $val => $testo ) {
+						printf( '<option value="%s"%s>%s</option>', esc_attr( $val ), selected( (string) $v, (string) $val, false ), esc_html( $testo ) );
+					}
+					echo '</select>';
+					break;
 				case 'interruttore':
 					$v = $salvato ? $valori[ $k ] : $pred;
 					printf(
@@ -118,6 +126,13 @@ add_action( 'save_post_page', function ( $post_id ) {
 		if ( 'immagine' === $c['tipo'] ) {
 			if ( absint( $v ) ) {
 				$valori[ $k ] = absint( $v );
+			}
+			continue;
+		}
+		if ( 'scelta' === $c['tipo'] ) {
+			$v = array_key_exists( (string) $v, $c['opzioni'] ) ? (string) $v : (string) $c['predefinito'];
+			if ( $v !== (string) $c['predefinito'] ) {
+				$valori[ $k ] = $v;
 			}
 			continue;
 		}

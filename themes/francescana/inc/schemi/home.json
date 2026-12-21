@@ -100,6 +100,16 @@
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
     },
+    "filigrana_04": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
+    },
     "04_01": {
      "tipo": "testo",
      "etichetta": "Testo",
@@ -155,6 +165,16 @@
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
     },
+    "filigrana_05": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "sx",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
+    },
     "05_01": {
      "tipo": "riga",
      "etichetta": "Titolo",
@@ -169,6 +189,16 @@
      "tipo": "interruttore",
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
+    },
+    "filigrana_06": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "dx",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
     },
     "video_itinerari": {
      "tipo": "video",
@@ -220,6 +250,16 @@
      "tipo": "interruttore",
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
+    },
+    "filigrana_07": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
     },
     "segnali_01": {
      "tipo": "riga",
@@ -280,6 +320,16 @@
      "tipo": "interruttore",
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
+    },
+    "filigrana_08": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
     },
     "video_abita": {
      "tipo": "video",
@@ -447,6 +497,16 @@
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
     },
+    "filigrana_09": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
+    },
     "08_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -481,6 +541,16 @@
      "tipo": "interruttore",
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
+    },
+    "filigrana_10": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
     },
     "09_01": {
      "tipo": "immagine",
@@ -566,6 +636,16 @@
      "tipo": "interruttore",
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
+    },
+    "filigrana_11": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
     },
     "video_sorrisi": {
      "tipo": "video",
@@ -663,6 +743,16 @@
      "tipo": "interruttore",
      "etichetta": "Mostra questa sezione nella home",
      "predefinito": "1"
+    },
+    "filigrana_13": {
+     "tipo": "scelta",
+     "etichetta": "Logo in filigrana (ruota mentre si scorre)",
+     "predefinito": "",
+     "opzioni": {
+      "": "Nessuno",
+      "dx": "A destra",
+      "sx": "A sinistra"
+     }
     },
     "12_01": {
      "tipo": "testo",
