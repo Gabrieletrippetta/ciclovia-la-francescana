@@ -32,7 +32,13 @@ function fr_testi_meta_box( $post, $box ) {
 	wp_nonce_field( 'fr_salva_testi', 'fr_testi_nonce' );
 	echo '<p class="description fr-testi__intro">Ogni campo parte dal testo originale. Puoi usare &lt;strong&gt;, &lt;em&gt;, &lt;br&gt; e link &lt;a href="…"&gt;. Se svuoti un campo, nella pagina resta vuoto. Le immagini si cambiano dalla Libreria media; “Ripristina” torna a quella originale.</p>';
 	foreach ( $schema['gruppi'] as $i => $g ) {
-		printf( '<details class="fr-testi__gruppo"%s><summary>%s <span>(%d)</span></summary><div class="fr-testi__campi">', 0 === $i ? ' open' : '', esc_html( $g['nome'] ), count( $g['campi'] ) );
+		$nascosta = false;
+		foreach ( $g['campi'] as $kk => $cc ) {
+			if ( 'interruttore' === $cc['tipo'] && isset( $valori[ $kk ] ) && '0' === (string) $valori[ $kk ] ) {
+				$nascosta = true;
+			}
+		}
+		printf( '<details class="fr-testi__gruppo"%s><summary>%s <span>(%d)</span>%s</summary><div class="fr-testi__campi">', 0 === $i ? ' open' : '', esc_html( $g['nome'] ), count( $g['campi'] ), $nascosta ? ' <em class="fr-testi__nascosta">nascosta</em>' : '' );
 		foreach ( $g['campi'] as $k => $c ) {
 			$id    = 'fr_testo_' . $k;
 			$nome  = 'fr_testi[' . $k . ']';
@@ -59,6 +65,13 @@ function fr_testi_meta_box( $post, $box ) {
 					if ( ! empty( $c['aiuto'] ) ) {
 						echo '<p class="description">' . esc_html( $c['aiuto'] ) . '</p>';
 					}
+					break;
+				case 'interruttore':
+					$v = $salvato ? $valori[ $k ] : $pred;
+					printf(
+						'<input type="hidden" name="%2$s" value="0"><label class="fr-interruttore"><input type="checkbox" id="%1$s" name="%2$s" value="1"%3$s> %4$s</label>',
+						esc_attr( $id ), esc_attr( $nome ), checked( '0' !== (string) $v, true, false ), 'Visibile ai visitatori (togli la spunta per nasconderla senza perdere i testi)'
+					);
 					break;
 				case 'link':
 					printf( '<input type="text" class="widefat code" id="%s" name="%s" value="%s">', esc_attr( $id ), esc_attr( $nome ), esc_attr( $salvato ? $valori[ $k ] : $pred ) );
@@ -105,6 +118,12 @@ add_action( 'save_post_page', function ( $post_id ) {
 		if ( 'immagine' === $c['tipo'] ) {
 			if ( absint( $v ) ) {
 				$valori[ $k ] = absint( $v );
+			}
+			continue;
+		}
+		if ( 'interruttore' === $c['tipo'] ) {
+			if ( '0' === (string) $v ) {
+				$valori[ $k ] = '0';
 			}
 			continue;
 		}

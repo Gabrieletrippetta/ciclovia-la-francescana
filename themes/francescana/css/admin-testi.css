@@ -9,3 +9,5 @@
 .fr-immagine img { width: 160px; height: 100px; object-fit: cover; border-radius: 3px; background: #f0f0f1; }
 .fr-file { display: flex; gap: 6px; align-items: center; }
 .fr-file .button { white-space: nowrap; }
+.fr-interruttore { font-weight: 400 !important; display: inline-flex !important; gap: 6px; align-items: center; padding: 6px 10px; background: #f0f6fc; border-radius: 3px; }
+.fr-testi__nascosta { margin-left: 6px; padding: 1px 8px; border-radius: 10px; background: #fcf0f1; color: #b32d2e; font-style: normal; font-weight: 400; font-size: 12px; }

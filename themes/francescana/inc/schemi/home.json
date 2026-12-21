@@ -4,6 +4,11 @@
   {
    "nome": "Testata (in alto)",
    "campi": {
+    "mostra_01": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "video_hero": {
      "tipo": "video",
      "etichetta": "Video (muto, in loop)",
@@ -25,6 +30,11 @@
   {
    "nome": "Striscia foto",
    "campi": {
+    "mostra_02": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "02_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -50,6 +60,11 @@
   {
    "nome": "Il percorso",
    "campi": {
+    "mostra_03": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "03_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -80,6 +95,11 @@
   {
    "nome": "Mappa + altimetria",
    "campi": {
+    "mostra_04": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "04_01": {
      "tipo": "testo",
      "etichetta": "Testo",
@@ -130,6 +150,11 @@
   {
    "nome": "Le tappe",
    "campi": {
+    "mostra_05": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "05_01": {
      "tipo": "riga",
      "etichetta": "Titolo",
@@ -140,6 +165,11 @@
   {
    "nome": "Itinerari d'ispirazione",
    "campi": {
+    "mostra_06": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "video_itinerari": {
      "tipo": "video",
      "etichetta": "Video (muto, in loop)",
@@ -186,6 +216,11 @@
   {
    "nome": "I segnali della ciclovia",
    "campi": {
+    "mostra_07": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "segnali_01": {
      "tipo": "riga",
      "etichetta": "Titolo",
@@ -241,6 +276,11 @@
   {
    "nome": "Abita",
    "campi": {
+    "mostra_08": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "video_abita": {
      "tipo": "video",
      "etichetta": "Video (muto, in loop)",
@@ -402,6 +442,11 @@
   {
    "nome": "Le comunità",
    "campi": {
+    "mostra_09": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "08_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -432,6 +477,11 @@
   {
    "nome": "Notizie",
    "campi": {
+    "mostra_10": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "09_01": {
      "tipo": "immagine",
      "etichetta": "Foto del mosaico (se non ci sono notizie con immagine)",
@@ -512,6 +562,11 @@
   {
    "nome": "Bacheca dei sorrisi",
    "campi": {
+    "mostra_11": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "video_sorrisi": {
      "tipo": "video",
      "etichetta": "Video (con audio e comandi)",
@@ -544,6 +599,11 @@
   {
    "nome": "Gli strumenti",
    "campi": {
+    "mostra_12": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "11_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",
@@ -599,6 +659,11 @@
   {
    "nome": "Un timbro per ogni tappa",
    "campi": {
+    "mostra_13": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "12_01": {
      "tipo": "testo",
      "etichetta": "Titolo",
@@ -634,6 +699,11 @@
   {
    "nome": "Immagine finale",
    "campi": {
+    "mostra_14": {
+     "tipo": "interruttore",
+     "etichetta": "Mostra questa sezione nella home",
+     "predefinito": "1"
+    },
     "13_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",

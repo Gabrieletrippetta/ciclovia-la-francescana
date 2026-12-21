@@ -7,6 +7,7 @@
 get_header();
 fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 ?>
+<?php if ( fr_mostra( 'mostra_01' ) ) : ?>
 <!-- ============ HERO (video) ============ -->
 <section class="hero">
 <video autoplay="" class="bg-video" loop="" muted="" playsinline="" poster="<?php fr_img_e( '01_01' ); ?>" preload="metadata">
@@ -15,6 +16,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <div class="hero__overlay"></div>
 <h1 class="hero__title animate__animated animate__fadeInUp"><?php fr_t( '01_02' ); ?></h1>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_02' ) ) : ?>
 <!-- ============ STRISCIA FOTO ============ -->
 <section class="photo-strip">
 <div class="row g-2 g-md-3 m-0">
@@ -22,6 +25,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <div class="col-5 p-0 ps-1 ps-md-2"><div aria-label="<?php fr_alt_e( '02_04' ); ?>" class="media ratio-strip" data-animate="fadeIn" data-delay="150" role="img" style="background-image:url('<?php fr_img_e( '02_03' ); ?>')"></div></div>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_03' ) ) : ?>
 <!-- ============ IL PERCORSO ============ -->
 <section class="percorso media media--section" id="percorso" style="background-image:url('<?php fr_img_e( '03_01' ); ?>')">
 <div class="container position-relative py-5">
@@ -30,6 +35,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <a class="btn btn-fr btn-fr--su-scuro mt-3" data-animate="fadeInUp" data-delay="300" href="<?php fr_u( '03_05' ); ?>"><?php fr_t( '03_04' ); ?></a>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_04' ) ) : ?>
 <!-- ============ MAPPA + ALTIMETRIA (interattive, collegate) ============ -->
 <section class="mappa bg-grigio py-5" id="mappa">
 <div class="container">
@@ -60,6 +67,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </div>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_05' ) ) : ?>
 <!-- ============ LE TAPPE (scorrimento orizzontale) ============ -->
 <section class="tappe py-5 filigrana filigrana--sx" id="tappe">
 <div class="container">
@@ -74,6 +83,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <?php fr_crediti_copertine(); ?>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_06' ) ) : ?>
 <!-- ============ ITINERARI D'ISPIRAZIONE (video) ============ -->
 <section class="itinerari py-5" id="itinerari">
 <div class="container-fluid px-0 filigrana filigrana--dx">
@@ -96,6 +107,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </div>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_07' ) ) : ?>
 <!-- ============ I SEGNALI DELLA CICLOVIA ============
      Tre immagini con didascalia. Testi e foto: Pagine › Home › "I segnali della ciclovia". -->
 <section class="segnali py-5" id="segnali">
@@ -111,6 +124,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </ul>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_08' ) ) : ?>
 <!-- ============ ABITA ============ -->
 <section class="abita py-5" id="abita">
 <div class="container">
@@ -146,6 +161,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <p class="abita__cta text-center mt-4 mb-0" data-animate="fadeInUp"><a href="<?php fr_u( '07_29' ); ?>"><?php fr_t( '07_28' ); ?></a></p>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_09' ) ) : ?>
 <!-- ============ LE COMUNITÀ ============ -->
 <section class="comunita" id="comunita">
 <div class="media media--section comunita__hero" style="background-image:url('<?php fr_img_e( '08_01' ); ?>')">
@@ -160,6 +177,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </div>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_10' ) ) : ?>
 <!-- ============ NOTIZIE ============ -->
 <section class="notizie py-5" id="notizie">
 <div class="container">
@@ -190,6 +209,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </div>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_11' ) ) : ?>
 <!-- ============ BACHECA DEI SORRISI (video con audio) ============ -->
 <section class="sorrisi pb-5" id="sorrisi">
 <div class="container text-center">
@@ -205,6 +226,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 <p class="small-text mt-3" data-animate="fadeInUp"><?php fr_t( '10_03' ); ?></p>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_12' ) ) : ?>
 <!-- ============ GLI STRUMENTI ============ -->
 <section class="strumenti media media--section py-5" id="strumenti" style="background-image:url('<?php fr_img_e( '11_01' ); ?>')">
 <div class="container position-relative">
@@ -224,6 +247,8 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </div>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_13' ) ) : ?>
 <!-- ============ UN TIMBRO PER OGNI TAPPA ============ -->
 <section class="timbri py-5" id="timbri">
 <div class="container">
@@ -248,7 +273,10 @@ fr_usa_schema( 'home', (int) get_option( 'page_on_front' ) );
 </div>
 </div>
 </section>
+<?php endif; ?>
+<?php if ( fr_mostra( 'mostra_14' ) ) : ?>
 <!-- ============ IMMAGINE FINALE ============ -->
 <section aria-label="<?php fr_alt_e( '13_02' ); ?>" class="media ratio-finale" role="img" style="background-image:url('<?php fr_img_e( '13_01' ); ?>')"></section>
+<?php endif; ?>
 <?php
 get_footer();

@@ -97,6 +97,10 @@ function fr_valore( $k ) {
 function fr_t( $k ) {
 	echo wp_kses_post( fr_valore( $k ) );
 }
+/** Sezione accesa o spenta (campo "Mostra questa sezione"). */
+function fr_mostra( $k ) {
+	return '0' !== (string) fr_valore( $k );
+}
 function fr_u( $k ) {
 	echo esc_url( fr_valore( $k ) );
 }
