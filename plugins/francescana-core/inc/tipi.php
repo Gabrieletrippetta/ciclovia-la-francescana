@@ -116,3 +116,13 @@ add_filter( 'wp_check_filetype_and_ext', function ( $data, $file, $filename ) {
 	}
 	return $data;
 }, 10, 3 );
+
+/*
+ * Tappe, Luoghi, Itinerari e Anelli si modificano con l'editor classico:
+ * titolo, testo e sotto TUTTI i campi della scheda in una sola pagina, senza pannelli nascosti.
+ * (Nell'editor a blocchi i riquadri dei campi finiscono in un pannello in fondo, facile da non vedere.)
+ * Le Notizie restano con l'editor a blocchi (servono il blocco "File" per gli allegati e le immagini).
+ */
+add_filter( 'use_block_editor_for_post_type', function ( $usa, $tipo ) {
+	return in_array( $tipo, array( 'tappa', 'luogo', 'itinerario', 'anello' ), true ) ? false : $usa;
+}, 10, 2 );
