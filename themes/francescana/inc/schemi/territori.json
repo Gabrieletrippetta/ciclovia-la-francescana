@@ -68,7 +68,7 @@
     "02_09": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede) 3",
-     "predefinito": "Uva matura sulla vite"
+     "predefinito": "Strada bianca tra i vigneti"
     }
    }
   },
@@ -150,7 +150,7 @@
     "05_03": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Veduta di Trevi"
+     "predefinito": "Trevi sulla collina, tra gli uliveti, sopra la valle"
     },
     "05_04": {
      "tipo": "testo",
@@ -242,7 +242,7 @@
     "07_03": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Veduta di Spoleto"
+     "predefinito": "La scalinata verso il Duomo di Spoleto"
     },
     "07_04": {
      "tipo": "testo",
@@ -334,7 +334,7 @@
     "09_03": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Veduta di Giano dell’Umbria"
+     "predefinito": "Giano dell’Umbria: edificio con la scritta «Giano dell’Umbria, alt. m 547»"
     },
     "09_04": {
      "tipo": "testo",
@@ -564,7 +564,7 @@
     "14_03": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Veduta di Assisi"
+     "predefinito": "Ciclisti su una strada bianca verso Assisi"
     },
     "14_04": {
      "tipo": "testo",

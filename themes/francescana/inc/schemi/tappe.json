@@ -37,7 +37,7 @@
     "03_02": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Vista dall’alto della valle con campi e paesi"
+     "predefinito": "Vista dall’alto della valle con colline e paesi"
     }
    }
   },
@@ -62,7 +62,7 @@
     "05_02": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Casa in pietra con ulivo"
+     "predefinito": "Vicolo in pietra di un borgo"
     },
     "05_03": {
      "tipo": "immagine",
@@ -72,7 +72,7 @@
     "05_04": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede) 2",
-     "predefinito": "Rami di ulivo con olive"
+     "predefinito": "Strada bianca tra gli ulivi"
     }
    }
   },

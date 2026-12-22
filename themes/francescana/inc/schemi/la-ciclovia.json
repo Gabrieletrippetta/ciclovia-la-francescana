@@ -27,7 +27,7 @@
     "02_02": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Ruota e pedali di una bicicletta tra l’erba alta"
+     "predefinito": "Ciclista su una strada bianca diritta tra i campi"
     },
     "02_03": {
      "tipo": "testo",
@@ -47,7 +47,7 @@
     "03_02": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Vigneti in autunno e colline coperte di ulivi"
+     "predefinito": "Colline coperte di ulivi e la valle sullo sfondo"
     }
    }
   },
@@ -92,7 +92,7 @@
     "06_02": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Eremo tra i boschi"
+     "predefinito": "Pendici boscose e la valle in lontananza"
     }
    }
   },
@@ -117,7 +117,7 @@
     "08_02": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Veduta di Assisi e della valle tra il verde"
+     "predefinito": "Gruppo di ciclisti su una strada bianca verso Assisi"
     },
     "08_03": {
      "tipo": "testo",
@@ -172,7 +172,7 @@
     "10_04": {
      "tipo": "riga",
      "etichetta": "Descrizione dell’immagine (per chi non vede)",
-     "predefinito": "Gruppo di ciclisti su una strada sterrata tra gli alberi"
+     "predefinito": "Ciclista su una strada bianca tra gli ulivi, con un borgo sulla collina"
     },
     "10_05": {
      "tipo": "testo",
