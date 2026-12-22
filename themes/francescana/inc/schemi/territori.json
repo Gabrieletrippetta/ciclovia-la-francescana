@@ -108,8 +108,8 @@
     },
     "04_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: Jan Skvaril, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Foligno_6.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "04_05": {
      "tipo": "testo",
@@ -154,8 +154,8 @@
     },
     "05_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: WikiRomaWiki, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Trevi_(Umbria)-_Panorama.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "05_05": {
      "tipo": "testo",
@@ -200,8 +200,8 @@
     },
     "06_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:CampelloSulClitunnoCampelloAltoPanorama4.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "06_05": {
      "tipo": "testo",
@@ -246,8 +246,8 @@
     },
     "07_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: Anna Nicoletta Menzella, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Spoleto_veduta_dalla_Rocca.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "07_05": {
      "tipo": "testo",
@@ -292,8 +292,8 @@
     },
     "08_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:CastelRitaldiPanorama1.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "08_05": {
      "tipo": "testo",
@@ -338,8 +338,8 @@
     },
     "09_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: Hagai Agmon-Snir, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:GianoDellUmbriaMar272024_01.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "09_05": {
      "tipo": "testo",
@@ -384,8 +384,8 @@
     },
     "10_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:GualdoCattaneoPanorama2.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "10_05": {
      "tipo": "testo",
@@ -430,8 +430,8 @@
     },
     "11_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: Diego Baglieri, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Montefalco_-_veduta_03.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "11_05": {
      "tipo": "testo",
@@ -476,8 +476,8 @@
     },
     "12_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: LigaDue, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:BevagnaPanorama1.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "12_05": {
      "tipo": "testo",
@@ -522,8 +522,8 @@
     },
     "13_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: Antonio Dazzetti, <a href=\"https://creativecommons.org/licenses/by/3.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY 3.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:06033_Cannara,_Province_of_Perugia,_Italy_-_panoramio.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "13_05": {
      "tipo": "testo",
@@ -568,8 +568,8 @@
     },
     "14_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: Gunnar Bach Pedersen, pubblico dominio, <a href=\"https://commons.wikimedia.org/wiki/File:Assisi_from_M_Subasio.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "14_05": {
      "tipo": "testo",
@@ -614,8 +614,8 @@
     },
     "15_04": {
      "tipo": "testo",
-     "etichetta": "Testo",
-     "predefinito": "Foto: WikiRomaWiki, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.it\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_di_Spello.jpg\" rel=\"noopener\" target=\"_blank\">Wikimedia Commons<span class=\"visually-hidden\"> (si apre in una nuova scheda)</span></a>"
+     "etichetta": "Crediti della foto (vuoto = nessuna riga)",
+     "predefinito": ""
     },
     "15_05": {
      "tipo": "testo",
