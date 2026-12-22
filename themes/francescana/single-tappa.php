@@ -8,6 +8,10 @@
 get_header();
 the_post();
 
+/* Testi comuni a tutte le tappe: Pagine › Le Tappe › "Testi comuni a tutte le pagine delle singole tappe". */
+$pagina_tappe = get_page_by_path( 'tappe' );
+fr_usa_schema( 'tappe', $pagina_tappe ? $pagina_tappe->ID : 0 );
+
 $id        = get_the_ID();
 $titolo    = get_the_title();
 $num       = fr_numero_tappa( $id );
@@ -65,7 +69,7 @@ if ( fr_campo( 'video' ) ) {
 
 <nav class="briciole container" aria-label="Sei qui">
   <ol>
-    <li><a href="<?php fr_link_e( 'tappe.html' ); ?>">Le Tappe</a></li>
+    <li><a href="<?php fr_link_e( 'tappe.html' ); ?>"><?php fr_t( 'tappa_briciole' ); ?></a></li>
     <li aria-current="page">Tappa <?php echo esc_html( $num ); ?> · <?php echo esc_html( $titolo ); ?></li>
   </ol>
 </nav>
@@ -75,7 +79,7 @@ if ( fr_campo( 'video' ) ) {
   <div class="container">
     <div class="row g-4 align-items-end">
       <div class="col-lg-5" data-animate="fadeInLeft">
-        <h2 class="titolo-sezione text-nero mb-1">Da <?php echo esc_html( $partenza ); ?> a <?php echo esc_html( $arrivo ); ?></h2>
+        <h2 class="titolo-sezione text-nero mb-1"><?php echo esc_html( fr_campo( 'titolo_presentazione' ) ? fr_campo( 'titolo_presentazione' ) : 'Da ' . $partenza . ' a ' . $arrivo ); ?></h2>
         <?php
         $sottotitolo = fr_campo( 'sottotitolo' );
         if ( $sottotitolo ) {
@@ -117,17 +121,17 @@ if ( fr_campo( 'video' ) ) {
         </div>
         <div class="altimetria-box mb-3">
           <div class="alt-head">
-            <span class="alt-title">Altimetria</span>
+            <span class="alt-title"><?php fr_t( 'tappa_altimetria' ); ?></span>
             <span class="alt-stats" id="alt-stats"></span>
           </div>
           <div id="altimetria" class="altimetria" role="img" aria-label="Profilo altimetrico dell'anello con la tappa <?php echo (int) fr_campo( 'numero' ); ?> evidenziata"></div>
-          <p class="alt-info mb-0" id="alt-info">Scorri sul grafico o sulla mappa</p>
+          <p class="alt-info mb-0" id="alt-info"><?php fr_t( 'tappa_alt_info' ); ?></p>
         </div>
         <p class="alt-demo small text-center mb-0" id="alt-demo" hidden>Tracciato dimostrativo: verrà sostituito dal GPX ufficiale.</p>
         <div class="d-flex flex-wrap gap-3 mt-3">
-          <button type="button" class="btn btn-fr" id="btn-esplora">Mappa a tutto schermo</button>
+          <button type="button" class="btn btn-fr" id="btn-esplora"><?php fr_t( 'tappa_btn_mappa' ); ?></button>
           <?php if ( $gpx ) : ?>
-          <a href="<?php echo esc_url( $gpx ); ?>" class="btn btn-fr" download>Scarica il GPX della tappa</a>
+          <a href="<?php echo esc_url( $gpx ); ?>" class="btn btn-fr" download><?php fr_t( 'tappa_btn_gpx' ); ?></a>
           <?php endif; ?>
         </div>
       </div>
@@ -168,7 +172,7 @@ $voci = array(
   <div class="container">
     <div class="row g-4 g-lg-5">
       <div class="col-lg-6" data-animate="fadeInLeft">
-        <h2 class="titolo-pagina text-nero mb-4">La tappa</h2>
+        <h2 class="titolo-pagina text-nero mb-4"><?php fr_t( 'tappa_titolo_dettagli' ); ?></h2>
         <div class="accordion fisarmonica" id="fisarmonica-tappa">
           <?php
           $i = 0;
@@ -178,10 +182,11 @@ $voci = array(
                   continue;
               }
               $i++;
+              $titolo_voce = fr_campo( $campo . '_titolo' ) ? fr_campo( $campo . '_titolo' ) : $v[0];
           ?>
           <div class="accordion-item">
             <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tappa-<?php echo (int) $i; ?>" aria-expanded="false" aria-controls="tappa-<?php echo (int) $i; ?>"><?php echo esc_html( $v[0] ); ?></button>
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tappa-<?php echo (int) $i; ?>" aria-expanded="false" aria-controls="tappa-<?php echo (int) $i; ?>"><?php echo esc_html( $titolo_voce ); ?></button>
             </h3>
             <div id="tappa-<?php echo (int) $i; ?>" class="accordion-collapse collapse" data-bs-parent="#fisarmonica-tappa">
               <div class="accordion-body"><?php fr_testo_o_segnaposto( wpautop( $html ), $v[1] ); ?></div>
@@ -211,7 +216,7 @@ if ( $c ) {
 <section class="blocco bg-crema pt-0">
   <div class="container">
     <?php if ( $prec || $succ ) : ?>
-    <h2 class="titolo-sezione text-nero mb-4">Continua il viaggio</h2>
+    <h2 class="titolo-sezione text-nero mb-4"><?php fr_t( 'tappa_continua' ); ?></h2>
     <div class="row g-4 altri-itinerari">
       <?php
       foreach ( array( 'Tappa precedente' => $prec, 'Tappa successiva' => $succ ) as $etichetta => $t ) :
@@ -225,11 +230,11 @@ if ( $c ) {
           }
       ?>
       <div class="col-md-6"><a href="<?php echo esc_url( get_permalink( $t ) ); ?>"><div class="media "<?php echo fr_sfondo( fr_copertina( $t, 'fr-scheda' ) ); // phpcs:ignore ?> role="img" aria-label="Veduta di <?php echo esc_attr( fr_partenza( $tt ) ); ?>"></div>
-        <span class="etichetta-prossimo"><?php echo 'Tappa precedente' === $etichetta ? '← Tappa precedente' : 'Tappa successiva →'; ?></span><br><span>Tappa <?php echo esc_html( fr_numero_tappa( $t->ID ) ); ?> · <?php echo esc_html( $tt ); ?></span></a></div>
+        <span class="etichetta-prossimo"><?php fr_t( 'Tappa precedente' === $etichetta ? 'tappa_prec' : 'tappa_succ' ); ?></span><br><span>Tappa <?php echo esc_html( fr_numero_tappa( $t->ID ) ); ?> · <?php echo esc_html( $tt ); ?></span></a></div>
       <?php endforeach; ?>
     </div>
     <?php endif; ?>
-    <p class="mt-4 mb-0"><a class="torna-su" href="<?php fr_link_e( 'tappe.html', '#tappe' ); ?>">Tutte le tappe</a></p>
+    <p class="mt-4 mb-0"><a class="torna-su" href="<?php fr_link_e( 'tappe.html', '#tappe' ); ?>"><?php fr_t( 'tappa_tutte' ); ?></a></p>
     <?php if ( $crediti ) : ?>
     <p class="crediti-foto">Foto: <?php echo wp_kses_post( implode( ' · ', $crediti ) ); ?></p>
     <?php endif; ?>

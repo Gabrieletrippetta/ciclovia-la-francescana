@@ -151,6 +151,61 @@
      "predefinito": "Le Tappe"
     }
    }
+  },
+  {
+   "nome": "Testi comuni a tutte le pagine delle singole tappe",
+   "campi": {
+    "tappa_briciole": {
+     "tipo": "riga",
+     "etichetta": "Briciole di pane: link all’elenco",
+     "predefinito": "Le Tappe"
+    },
+    "tappa_altimetria": {
+     "tipo": "riga",
+     "etichetta": "Titolo del grafico",
+     "predefinito": "Altimetria"
+    },
+    "tappa_alt_info": {
+     "tipo": "riga",
+     "etichetta": "Suggerimento sotto il grafico",
+     "predefinito": "Scorri sul grafico o sulla mappa"
+    },
+    "tappa_btn_mappa": {
+     "tipo": "riga",
+     "etichetta": "Pulsante della mappa",
+     "predefinito": "Mappa a tutto schermo"
+    },
+    "tappa_btn_gpx": {
+     "tipo": "riga",
+     "etichetta": "Pulsante del GPX",
+     "predefinito": "Scarica il GPX della tappa"
+    },
+    "tappa_titolo_dettagli": {
+     "tipo": "riga",
+     "etichetta": "Titolo della fisarmonica",
+     "predefinito": "La tappa"
+    },
+    "tappa_continua": {
+     "tipo": "riga",
+     "etichetta": "Titolo in fondo alla pagina",
+     "predefinito": "Continua il viaggio"
+    },
+    "tappa_prec": {
+     "tipo": "riga",
+     "etichetta": "Etichetta della tappa precedente",
+     "predefinito": "← Tappa precedente"
+    },
+    "tappa_succ": {
+     "tipo": "riga",
+     "etichetta": "Etichetta della tappa successiva",
+     "predefinito": "Tappa successiva →"
+    },
+    "tappa_tutte": {
+     "tipo": "riga",
+     "etichetta": "Link all’elenco in fondo",
+     "predefinito": "Tutte le tappe"
+    }
+   }
   }
  ]
 }
