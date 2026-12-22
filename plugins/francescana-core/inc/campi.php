@@ -21,7 +21,7 @@ function fr_definizione_campi() {
 				'km'                => array( 'tipo' => 'text', 'etichetta' => 'Lunghezza', 'aiuto' => 'Es. 15,6 km' ),
 				'salita'            => array( 'tipo' => 'text', 'etichetta' => 'Salita', 'aiuto' => 'Es. 160 m D+' ),
 				'discesa'           => array( 'tipo' => 'text', 'etichetta' => 'Discesa', 'aiuto' => 'Es. 30 m D−' ),
-				'video'             => array( 'tipo' => 'url', 'etichetta' => 'Video della testata (MP4)', 'aiuto' => 'Facoltativo, muto e in loop: “Scegli file” per caricarlo nella Libreria media. Senza video si vede l’immagine in evidenza.' ),
+				'video'             => array( 'tipo' => 'url', 'etichetta' => 'Video di copertina (MP4)', 'aiuto' => 'Facoltativo, muto e in loop: “Scegli file” per caricarlo nella Libreria media. Va nella testata della tappa e nella sua scheda della pagina “Le Tappe”. In home resta sempre l’immagine in evidenza, che fa anche da anteprima del video.' ),
 				'gpx'               => array( 'tipo' => 'url', 'etichetta' => 'File GPX della tappa', 'aiuto' => 'Il file scaricabile dalla pagina. La mappa usa il tracciato completo della ciclovia.' ),
 				'galleria'          => array( 'tipo' => 'galleria', 'etichetta' => 'Foto della tappa', 'aiuto' => 'Fino a 5 foto, nell’ordine in cui compaiono. La copertina è l’“Immagine in evidenza”. Il testo alternativo si scrive nella Libreria media.' ),
 				'citazione'         => array( 'tipo' => 'textarea', 'etichetta' => 'Frase o citazione' ),

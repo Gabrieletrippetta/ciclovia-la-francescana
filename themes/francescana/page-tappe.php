@@ -8,7 +8,8 @@ get_header();
 fr_usa_schema( 'tappe' );
 ?>
 <!-- ============ HERO ============ -->
-<section class="hero-pagina media" style="background-image:url('<?php fr_img_e( '01_01' ); ?>')">
+<section class="hero-pagina media<?php echo fr_valore( 'video_testata' ) ? ' hero-pagina--video' : ''; ?>" style="background-image:url('<?php fr_img_e( '01_01' ); ?>')">
+<?php fr_video_sfondo( 'video_testata', '01_01' ); ?>
 <div class="container">
 <h1 class="hero-pagina__titolo" data-animate="fadeInUp"><?php fr_t( '01_02' ); ?></h1>
 </div>

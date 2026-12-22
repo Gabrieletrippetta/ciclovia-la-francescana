@@ -4,6 +4,12 @@
   {
    "nome": "Testata (in alto)",
    "campi": {
+    "video_testata": {
+     "tipo": "video",
+     "etichetta": "Video della testata",
+     "predefinito": "",
+     "aiuto": "MP4 muto, in loop (“Scegli dalla Libreria media”). Vuoto = si vede la foto; con il video la foto resta come anteprima."
+    },
     "01_01": {
      "tipo": "immagine",
      "etichetta": "Immagine",
